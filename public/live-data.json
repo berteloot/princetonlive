@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T07:24:12.469Z",
+  "generatedAt": "2026-11-29T17:48:42.648Z",
   "weather": {
-    "temperature": 36,
-    "shortForecast": "Clear",
-    "wind": "5 mph W",
-    "detailedForecast": "Clear, with a low around 36. West wind around 5 mph.",
+    "temperature": 55,
+    "shortForecast": "Partly Sunny",
+    "wind": "5 mph S",
+    "detailedForecast": "Partly sunny, with a high near 55. South wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -20,20 +20,6 @@
       "tags": [],
       "isoDate": "2026-11-29",
       "startHour": 11
-    },
-    {
-      "title": "You Can See Everything",
-      "source": "Garden Theatre",
-      "dateLabel": "Nov 29",
-      "timeLabel": "12:45 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-11-29",
-      "startHour": 12
     },
     {
       "title": "I Play Rocky",
@@ -2154,7 +2140,7 @@
       "iso": "2026-11-29",
       "label": "Nov 29",
       "weekday": "Sun",
-      "count": 10
+      "count": 9
     },
     {
       "iso": "2026-11-30",
@@ -2200,7 +2186,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Clear, 36F"
+      "detail": "Partly Sunny, 55F"
     },
     {
       "name": "Princeton University Events",
@@ -2224,7 +2210,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "28 showtimes"
+      "detail": "27 showtimes"
     }
   ]
 }
