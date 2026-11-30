@@ -1,94 +1,15 @@
 {
-  "generatedAt": "2026-11-30T00:10:57.598Z",
+  "generatedAt": "2026-11-30T08:17:21.026Z",
   "weather": {
     "temperature": 45,
-    "shortForecast": "Cloudy then Rain",
-    "wind": "5 to 10 mph S",
-    "detailedForecast": "Rain after midnight. Cloudy. Low around 45, with temperatures rising to around 51 overnight. South wind 5 to 10 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+    "shortForecast": "Rain",
+    "wind": "10 mph S",
+    "detailedForecast": "Rain. Cloudy. Low around 45, with temperatures rising to around 51 overnight. South wind around 10 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Worship Service in the University Chapel",
-      "source": "Princeton University",
-      "dateLabel": "Nov 29",
-      "timeLabel": "11:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/worship-service-university-chapel-12",
-      "tags": [],
-      "isoDate": "2026-11-29",
-      "startHour": 11
-    },
-    {
-      "title": "Silent Book Club",
-      "source": "Princeton University",
-      "dateLabel": "Nov 29",
-      "timeLabel": "2:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/silent-book-club-1",
-      "tags": [
-        "new",
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-11-29",
-      "startHour": 14
-    },
-    {
-      "title": "Concert: Steve Kramer/Liam Sutcliffe Quartet",
-      "source": "Princeton Public Library",
-      "dateLabel": "Nov 29",
-      "timeLabel": "3:00pm - 4:15pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/17671602",
-      "tags": [
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-11-29",
-      "startHour": 15
-    },
-    {
-      "title": "Men's Ice Hockey vs Quinnipiac",
-      "source": "Princeton University",
-      "dateLabel": "Nov 29",
-      "timeLabel": "4:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mens-ice-hockey-vs-quinnipiac",
-      "tags": [],
-      "isoDate": "2026-11-29",
-      "startHour": 16
-    },
-    {
-      "title": "You Can See Everything",
-      "source": "Garden Theatre",
-      "dateLabel": "Nov 29",
-      "timeLabel": "7:30 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-11-29",
-      "startHour": 19
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Nov 29",
-      "timeLabel": "8:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-11-29",
-      "startHour": 20
-    },
     {
       "title": "Site: Exhibition by Carlos Agredano",
       "source": "Princeton University",
@@ -497,20 +418,6 @@
       "startHour": 15
     },
     {
-      "title": "Kids & Teens: Homework Help",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 01",
-      "timeLabel": "3:30pm - 6:00pm",
-      "location": "Princeton Public Library - CoLab Space",
-      "url": "https://princetonlibrary.libnet.info/event/17480006",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-01",
-      "startHour": 15
-    },
-    {
       "title": "Kids: Tinker Tuesday, Lego",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 01",
@@ -520,6 +427,20 @@
       "tags": [
         "family",
         "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-01",
+      "startHour": 15
+    },
+    {
+      "title": "Kids & Teens: Homework Help",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 01",
+      "timeLabel": "3:30pm - 6:00pm",
+      "location": "Princeton Public Library - CoLab Space",
+      "url": "https://princetonlibrary.libnet.info/event/17480006",
+      "tags": [
+        "family",
         "practical"
       ],
       "isoDate": "2026-12-01",
@@ -606,6 +527,20 @@
       "startHour": 18
     },
     {
+      "title": "Celebrate Hispanic Heritage/Celebre la Herencia Hispana",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 01",
+      "timeLabel": "6:00pm - 7:30pm",
+      "location": "Princeton Public Library - Quiet Room",
+      "url": "https://princetonlibrary.libnet.info/event/17784712",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-01",
+      "startHour": 18
+    },
+    {
       "title": "Workshop: Writers Room",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 01",
@@ -615,20 +550,6 @@
       "tags": [
         "culture",
         "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-01",
-      "startHour": 18
-    },
-    {
-      "title": "Celebrate Hispanic Heritage/Celebre la Herencia Hispana",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 01",
-      "timeLabel": "6:00pm - 7:30pm",
-      "location": "Princeton Public Library - Quiet Room",
-      "url": "https://princetonlibrary.libnet.info/event/17784712",
-      "tags": [
-        "family",
         "practical"
       ],
       "isoDate": "2026-12-01",
@@ -979,6 +900,19 @@
       "startHour": 15
     },
     {
+      "title": "English Conversation (virtual)",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 02",
+      "timeLabel": "4:00pm - 5:30pm",
+      "location": "Virtual - Google Meet",
+      "url": "https://princetonlibrary.libnet.info/event/16837165",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-02",
+      "startHour": 16
+    },
+    {
       "title": "Kids: Upcycled Craft Club: Name Banner",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 02",
@@ -988,19 +922,6 @@
       "tags": [
         "family",
         "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 16
-    },
-    {
-      "title": "English Conversation (virtual)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "4:00pm - 5:30pm",
-      "location": "Virtual - Google Meet",
-      "url": "https://princetonlibrary.libnet.info/event/16837165",
-      "tags": [
         "practical"
       ],
       "isoDate": "2026-12-02",
@@ -1101,14 +1022,13 @@
       "startHour": 17
     },
     {
-      "title": "Sustainable Minds: Diverting Food Waste in Princeton",
+      "title": "Words in Common Book Group",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 02",
-      "timeLabel": "6:00pm - 7:30pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/17875607",
+      "timeLabel": "6:00pm - 7:00pm",
+      "location": "Princeton Public Library - Conference Room",
+      "url": "https://princetonlibrary.libnet.info/event/17028770",
       "tags": [
-        "culture",
         "practical"
       ],
       "isoDate": "2026-12-02",
@@ -1131,13 +1051,14 @@
       "startHour": 18
     },
     {
-      "title": "Words in Common Book Group",
+      "title": "Sustainable Minds: Diverting Food Waste in Princeton",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 02",
-      "timeLabel": "6:00pm - 7:00pm",
-      "location": "Princeton Public Library - Conference Room",
-      "url": "https://princetonlibrary.libnet.info/event/17028770",
+      "timeLabel": "6:00pm - 7:30pm",
+      "location": "Princeton Public Library - Community Room",
+      "url": "https://princetonlibrary.libnet.info/event/17875607",
       "tags": [
+        "culture",
         "practical"
       ],
       "isoDate": "2026-12-02",
@@ -1315,20 +1236,6 @@
       "startHour": 12
     },
     {
-      "title": "Voices of the 250th",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 03",
-      "timeLabel": "12:00pm - 2:00pm",
-      "location": "Princeton Public Library - Lobby",
-      "url": "https://princetonlibrary.libnet.info/event/17936511",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-03",
-      "startHour": 12
-    },
-    {
       "title": "Kids: Baby Play Group",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 03",
@@ -1337,6 +1244,20 @@
       "url": "https://princetonlibrary.libnet.info/event/14662551",
       "tags": [
         "new",
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-03",
+      "startHour": 12
+    },
+    {
+      "title": "Voices of the 250th",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 03",
+      "timeLabel": "12:00pm - 2:00pm",
+      "location": "Princeton Public Library - Lobby",
+      "url": "https://princetonlibrary.libnet.info/event/17936511",
+      "tags": [
         "family",
         "practical"
       ],
@@ -1972,20 +1893,6 @@
       "startHour": 14
     },
     {
-      "title": "Kids: Spanish Storytime",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 05",
-      "timeLabel": "2:00pm - 2:30pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/17190381",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 14
-    },
-    {
       "title": "Kids & Teens: Science Saturdays",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 05",
@@ -1995,6 +1902,20 @@
       "tags": [
         "family",
         "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-05",
+      "startHour": 14
+    },
+    {
+      "title": "Kids: Spanish Storytime",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 05",
+      "timeLabel": "2:00pm - 2:30pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17190381",
+      "tags": [
+        "family",
         "practical"
       ],
       "isoDate": "2026-12-05",
@@ -2091,15 +2012,205 @@
       ],
       "isoDate": "2026-12-05",
       "startHour": 20
+    },
+    {
+      "title": "Adult Winter Reading Program",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 06",
+      "timeLabel": "All day",
+      "location": "Princeton Public Library",
+      "url": "https://princetonlibrary.libnet.info/event/17635410",
+      "tags": [
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 0
+    },
+    {
+      "title": "Site: Exhibition by Carlos Agredano",
+      "source": "Princeton University",
+      "dateLabel": "Dec 6",
+      "timeLabel": "9:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-20",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 9
+    },
+    {
+      "title": "Worship Service in the University Chapel",
+      "source": "Princeton University",
+      "dateLabel": "Dec 6",
+      "timeLabel": "11:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/worship-service-university-chapel-13",
+      "tags": [],
+      "isoDate": "2026-12-06",
+      "startHour": 11
+    },
+    {
+      "title": "Writers Project Workshop",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 06",
+      "timeLabel": "12:30pm - 2:30pm",
+      "location": "Princeton Public Library - Conference Room",
+      "url": "https://princetonlibrary.libnet.info/event/17100906",
+      "tags": [
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 12
+    },
+    {
+      "title": "Guided tour: The Art of Japanese Publishing",
+      "source": "Princeton University",
+      "dateLabel": "Dec 6",
+      "timeLabel": "1:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/guided-tour-art-japanese-publishing-10",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 13
+    },
+    {
+      "title": "Major Matchmaking and Melt",
+      "source": "Princeton University",
+      "dateLabel": "Dec 6",
+      "timeLabel": "1:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/major-matchmaking-and-melt",
+      "tags": [],
+      "isoDate": "2026-12-06",
+      "startHour": 13
+    },
+    {
+      "title": "The Lion in Winter",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 6",
+      "timeLabel": "1:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=lion-in-winter",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 13
+    },
+    {
+      "title": "Betrayal by Harold Pinter",
+      "source": "Princeton University",
+      "dateLabel": "Dec 6",
+      "timeLabel": "2:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/betrayal-harold-pinter-0",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 14
+    },
+    {
+      "title": "Kids: Make a Robot Workshop: Bristlebots",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 06",
+      "timeLabel": "2:00pm - 3:00pm",
+      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
+      "url": "https://princetonlibrary.libnet.info/event/17875610",
+      "tags": [
+        "family",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 14
+    },
+    {
+      "title": "Kids: Russian Storytime",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 06",
+      "timeLabel": "2:30pm - 3:00pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17381905",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 14
+    },
+    {
+      "title": "MUS 324: J.S. Bach and the Sacred Cantata Through Performance and Study",
+      "source": "Princeton University",
+      "dateLabel": "Dec 6",
+      "timeLabel": "3:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/mus-324-js-bach-and-sacred-cantata-through-performance-and-study",
+      "tags": [
+        "new",
+        "culture"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 15
+    },
+    {
+      "title": "Kids: Russian Book Club",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 06",
+      "timeLabel": "3:00pm - 3:45pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17381861",
+      "tags": [
+        "family",
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 15
+    },
+    {
+      "title": "Conversation: \"The Damned Presbyterians\"",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 06",
+      "timeLabel": "4:00pm - 5:30pm",
+      "location": "Off-Site - Nassau Presbyterian Church",
+      "url": "https://princetonlibrary.libnet.info/event/17980745",
+      "tags": [
+        "family",
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 16
+    },
+    {
+      "title": "TERANGA: African Music Ensemble Winter Concert",
+      "source": "Princeton University",
+      "dateLabel": "Dec 6",
+      "timeLabel": "6:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/teranga-african-music-ensemble-winter-concert",
+      "tags": [
+        "new",
+        "culture"
+      ],
+      "isoDate": "2026-12-06",
+      "startHour": 18
     }
   ],
   "days": [
-    {
-      "iso": "2026-11-29",
-      "label": "Nov 29",
-      "weekday": "Sun",
-      "count": 6
-    },
     {
       "iso": "2026-11-30",
       "label": "Nov 30",
@@ -2135,6 +2246,12 @@
       "label": "Dec 5",
       "weekday": "Sat",
       "count": 21
+    },
+    {
+      "iso": "2026-12-06",
+      "label": "Dec 6",
+      "weekday": "Sun",
+      "count": 14
     }
   ],
   "windowDays": 7,
@@ -2144,7 +2261,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Cloudy then Rain, 45F"
+      "detail": "Rain, 45F"
     },
     {
       "name": "Princeton University Events",
@@ -2156,19 +2273,19 @@
       "name": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/events",
       "status": "ok",
-      "detail": "56 events"
+      "detail": "63 events"
     },
     {
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
       "status": "ok",
-      "detail": "2 calendar items"
+      "detail": "3 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "24 showtimes"
+      "detail": "22 showtimes"
     }
   ]
 }
