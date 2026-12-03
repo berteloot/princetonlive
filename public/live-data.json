@@ -1,523 +1,15 @@
 {
-  "generatedAt": "2026-12-02T15:06:42.553Z",
+  "generatedAt": "2026-12-03T17:16:48.198Z",
   "weather": {
-    "temperature": 50,
-    "shortForecast": "Sunny",
-    "wind": "0 mph ",
-    "detailedForecast": "Sunny. High near 50, with temperatures falling to around 44 in the afternoon. South wind around 0 mph.",
+    "temperature": 55,
+    "shortForecast": "Mostly Sunny",
+    "wind": "5 mph SW",
+    "detailedForecast": "Mostly sunny, with a high near 55. Southwest wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Site: Exhibition by Carlos Agredano",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "7:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-16",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 7
-    },
-    {
-      "title": "Drop in and Knit",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "10:00am - 12:00pm",
-      "location": "Princeton Public Library - Quiet Room",
-      "url": "https://princetonlibrary.libnet.info/event/17144894",
-      "tags": [
-        "new",
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 10
-    },
-    {
-      "title": "Digital Scholarship Foundations: Static Websites (4 of 4)",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "10:30 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/digital-scholarship-foundations-static-websites-4-4",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 10
-    },
-    {
-      "title": "Kids: Storytime!",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "10:30am - 11:00am",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/14660970",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 10
-    },
-    {
-      "title": "Kids: Baby Storytime",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "11:30am - 12:00pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/14662404",
-      "tags": [
-        "family"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 11
-    },
-    {
-      "title": "Wednesday Seminar Series, Mossavar-Rahmani Center for Iran & Persian Gulf Studies",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "12:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/wednesday-seminar-series-mossavar-rahmani-center-iran-persian-gulf-studies-10",
-      "tags": [],
-      "isoDate": "2026-12-02",
-      "startHour": 12
-    },
-    {
-      "title": "Informational Meetings for Theater & Music Theater Juniors",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "12:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/informational-meetings-theater-music-theater-juniors-0",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 12
-    },
-    {
-      "title": "Kids: Baby Play Group",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "12:00pm - 1:00pm",
-      "location": "Princeton Public Library",
-      "url": "https://princetonlibrary.libnet.info/event/14662337",
-      "tags": [
-        "new",
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 12
-    },
-    {
-      "title": "You Can See Everything",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 2",
-      "timeLabel": "12:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 12
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 2",
-      "timeLabel": "12:30 PM (OC)",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 12
-    },
-    {
-      "title": "MPP 231: Princeton Steel Band Performance",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "2:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mpp-231-princeton-steel-band-performance-0",
-      "tags": [
-        "new",
-        "culture"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 14
-    },
-    {
-      "title": "Responsible AI: Crafting a Research Dataset",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "3:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/responsible-ai-crafting-research-dataset",
-      "tags": [
-        "culture"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 15
-    },
-    {
-      "title": "Pace Center Summer Internships Drop-in",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "3:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/pace-center-summer-internships-drop-7",
-      "tags": [
-        "new"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 15
-    },
-    {
-      "title": "McGraw Undergraduate Learning Program - Learning Concierge",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "3:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-program-learning-concierge-24",
-      "tags": [],
-      "isoDate": "2026-12-02",
-      "startHour": 15
-    },
-    {
-      "title": "Fall 2026 End of Semester Showings in Dance",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "3:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/fall-2026-end-semester-showings-dance",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 15
-    },
-    {
-      "title": "“Acting through Song” Final Showing",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "3:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/acting-through-song-final-showing",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 15
-    },
-    {
-      "title": "Kids & Teens: Homework Help",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "3:30pm - 6:00pm",
-      "location": "Princeton Public Library - CoLab Space",
-      "url": "https://princetonlibrary.libnet.info/event/17507798",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 15
-    },
-    {
-      "title": "You Can See Everything",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 2",
-      "timeLabel": "3:30 PM (OC)",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 15
-    },
-    {
-      "title": "Kids: Upcycled Craft Club: Name Banner",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "4:00pm - 5:00pm",
-      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
-      "url": "https://princetonlibrary.libnet.info/event/17381980",
-      "tags": [
-        "family",
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 16
-    },
-    {
-      "title": "English Conversation (virtual)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "4:00pm - 5:30pm",
-      "location": "Virtual - Google Meet",
-      "url": "https://princetonlibrary.libnet.info/event/16837165",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 16
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 2",
-      "timeLabel": "4:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 16
-    },
-    {
-      "title": "InterVarsity Small Group",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "4:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/intervarsity-small-group-9",
-      "tags": [],
-      "isoDate": "2026-12-02",
-      "startHour": 16
-    },
-    {
-      "title": "Ambassadors Without a Mandate? Towards a Diasporic Approach to Cultural Objects",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "4:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/ambassadors-without-mandate-towards-diasporic-approach-cultural-objects",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 16
-    },
-    {
-      "title": "Poet: Dunya Mikhail in conversation with Jeff Chu",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "4:30pm - 5:30pm",
-      "location": "Princeton Public Library - Newsroom",
-      "url": "https://princetonlibrary.libnet.info/event/17936502",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 16
-    },
-    {
-      "title": "The Cretaceous World of Egg Mountain: 150 Years of Princeton Paleontology",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "5:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/cretaceous-world-egg-mountain-150-years-princeton-paleontology",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 17
-    },
-    {
-      "title": "YDSA Weekly Meeting",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "5:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/ydsa-weekly-meeting-19",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 17
-    },
-    {
-      "title": "Deliberating Rights in Private Relations: A Civic Republican Approach",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "5:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/deliberating-rights-private-relations-civic-republican-approach",
-      "tags": [
-        "family",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 17
-    },
-    {
-      "title": "Learn English at the Library (High Beginner)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "6:00pm - 7:30pm",
-      "location": "Princeton Public Library - Tower Room",
-      "url": "https://princetonlibrary.libnet.info/event/17154701",
-      "tags": [
-        "new",
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 18
-    },
-    {
-      "title": "Words in Common Book Group",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "6:00pm - 7:00pm",
-      "location": "Princeton Public Library - Conference Room",
-      "url": "https://princetonlibrary.libnet.info/event/17028770",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 18
-    },
-    {
-      "title": "Sustainable Minds: Diverting Food Waste in Princeton",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 02",
-      "timeLabel": "6:00pm - 7:30pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/17875607",
-      "tags": [
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 18
-    },
-    {
-      "title": "My Night at Maud’s",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 2",
-      "timeLabel": "7:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=my-night-at-mauds",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 19
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 2",
-      "timeLabel": "7:15 PM (OC)",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 19
-    },
-    {
-      "title": "Jazz at Princeton presents: Jazz Small Groups I and X",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "7:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/jazz-princeton-presents-jazz-small-groups-i-and-x",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 19
-    },
-    {
-      "title": "Best Buddies Meeting",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "7:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/best-buddies-meeting",
-      "tags": [
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 19
-    },
-    {
-      "title": "Princeton Christian Fellowship Bible studies",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "8:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/princeton-christian-fellowship-bible-studies-18",
-      "tags": [],
-      "isoDate": "2026-12-02",
-      "startHour": 20
-    },
-    {
-      "title": "STB/CPR training",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "8:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/stbcpr-training",
-      "tags": [],
-      "isoDate": "2026-12-02",
-      "startHour": 20
-    },
-    {
-      "title": "Princeton Pianists Ensemble presents: Continuum",
-      "source": "Princeton University",
-      "dateLabel": "Dec 2",
-      "timeLabel": "8:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/princeton-pianists-ensemble-presents-continuum",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-02",
-      "startHour": 20
-    },
     {
       "title": "Site: Exhibition by Carlos Agredano",
       "source": "Princeton University",
@@ -547,19 +39,6 @@
       "startHour": 10
     },
     {
-      "title": "Fiction Book Group",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 03",
-      "timeLabel": "10:30am - 11:30am",
-      "location": "Princeton Public Library - Conference Room",
-      "url": "https://princetonlibrary.libnet.info/event/17618042",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-03",
-      "startHour": 10
-    },
-    {
       "title": "Kids: Storytime!",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 03",
@@ -568,6 +47,19 @@
       "url": "https://princetonlibrary.libnet.info/event/14661284",
       "tags": [
         "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-03",
+      "startHour": 10
+    },
+    {
+      "title": "Fiction Book Group",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 03",
+      "timeLabel": "10:30am - 11:30am",
+      "location": "Princeton Public Library - Conference Room",
+      "url": "https://princetonlibrary.libnet.info/event/17618042",
+      "tags": [
         "practical"
       ],
       "isoDate": "2026-12-03",
@@ -610,6 +102,20 @@
       "startHour": 12
     },
     {
+      "title": "Voices of the 250th",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 03",
+      "timeLabel": "12:00pm - 2:00pm",
+      "location": "Princeton Public Library - Lobby",
+      "url": "https://princetonlibrary.libnet.info/event/17936511",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-03",
+      "startHour": 12
+    },
+    {
       "title": "Kids: Baby Play Group",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 03",
@@ -618,20 +124,6 @@
       "url": "https://princetonlibrary.libnet.info/event/14662551",
       "tags": [
         "new",
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-03",
-      "startHour": 12
-    },
-    {
-      "title": "Voices of the 250th",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 03",
-      "timeLabel": "12:00pm - 2:00pm",
-      "location": "Princeton Public Library - Lobby",
-      "url": "https://princetonlibrary.libnet.info/event/17936511",
-      "tags": [
         "family",
         "practical"
       ],
@@ -1096,17 +588,6 @@
       "timeLabel": "6:00 PM",
       "location": "Princeton campus",
       "url": "https://www.princeton.edu/events/2026/mens-squash-vs-western",
-      "tags": [],
-      "isoDate": "2026-12-04",
-      "startHour": 18
-    },
-    {
-      "title": "MLP - Night of Qira'at",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "6:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mlp-night-qiraat",
       "tags": [],
       "isoDate": "2026-12-04",
       "startHour": 18
@@ -1877,6 +1358,20 @@
       "startHour": 13
     },
     {
+      "title": "Library Reads",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 07",
+      "timeLabel": "1:00pm - 2:00pm",
+      "location": "Virtual - Zoom Meeting",
+      "url": "https://princetonlibrary.libnet.info/event/16701721",
+      "tags": [
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-07",
+      "startHour": 13
+    },
+    {
       "title": "Tech: Microsoft Excel for Beginners Part 2",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 07",
@@ -1885,20 +1380,6 @@
       "url": "https://princetonlibrary.libnet.info/event/17618419",
       "tags": [
         "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 13
-    },
-    {
-      "title": "Library Reads",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "1:00pm - 2:00pm",
-      "location": "Virtual - Zoom Meeting",
-      "url": "https://princetonlibrary.libnet.info/event/16701721",
-      "tags": [
         "rain",
         "practical"
       ],
@@ -2157,20 +1638,6 @@
       "startHour": 10
     },
     {
-      "title": "Art: Princeton Sketchers",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 08",
-      "timeLabel": "10:30am - 12:30pm",
-      "location": "Princeton Public Library - Conference Room",
-      "url": "https://princetonlibrary.libnet.info/event/17590211",
-      "tags": [
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-08",
-      "startHour": 10
-    },
-    {
       "title": "Kids: Playtime Fun: At the Market",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 08",
@@ -2181,6 +1648,20 @@
         "new",
         "family",
         "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-08",
+      "startHour": 10
+    },
+    {
+      "title": "Art: Princeton Sketchers",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 08",
+      "timeLabel": "10:30am - 12:30pm",
+      "location": "Princeton Public Library - Conference Room",
+      "url": "https://princetonlibrary.libnet.info/event/17590211",
+      "tags": [
+        "culture",
         "practical"
       ],
       "isoDate": "2026-12-08",
@@ -2198,6 +1679,22 @@
       "startHour": 14
     },
     {
+      "title": "Kids: Tinker Tuesday: Magna-Tiles",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 08",
+      "timeLabel": "3:30pm - 4:30pm",
+      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
+      "url": "https://princetonlibrary.libnet.info/event/17620153",
+      "tags": [
+        "new",
+        "family",
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-08",
+      "startHour": 15
+    },
+    {
       "title": "Kids & Teens: Homework Help",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 08",
@@ -2212,16 +1709,13 @@
       "startHour": 15
     },
     {
-      "title": "Kids: Tinker Tuesday: Magna-Tiles",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 08",
-      "timeLabel": "3:30pm - 4:30pm",
-      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
-      "url": "https://princetonlibrary.libnet.info/event/17620153",
+      "title": "Council Virtual Closed Session",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 8, 2026",
+      "timeLabel": "03:30 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7916",
       "tags": [
-        "new",
-        "family",
-        "culture",
         "practical"
       ],
       "isoDate": "2026-12-08",
@@ -2298,6 +1792,20 @@
       "startHour": 17
     },
     {
+      "title": "Enclaves: Student Films from “The Visible Wild”",
+      "source": "Princeton University",
+      "dateLabel": "Dec 8",
+      "timeLabel": "5:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/enclaves-student-films-visible-wild",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-08",
+      "startHour": 17
+    },
+    {
       "title": "The Floor is Yours",
       "source": "Princeton University",
       "dateLabel": "Dec 8",
@@ -2318,7 +1826,7 @@
       "source": "Princeton Public Library",
       "dateLabel": "Dec 08",
       "timeLabel": "6:00pm - 7:00pm",
-      "location": "Princeton Public Library - Community Room",
+      "location": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/event/17954113",
       "tags": [
         "family",
@@ -2420,15 +1928,425 @@
       "tags": [],
       "isoDate": "2026-12-08",
       "startHour": 20
+    },
+    {
+      "title": "Site: Exhibition by Carlos Agredano",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "7:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-23",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 7
+    },
+    {
+      "title": "Drop in and Knit",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "10:00am - 12:00pm",
+      "location": "Princeton Public Library - Quiet Room",
+      "url": "https://princetonlibrary.libnet.info/event/17144895",
+      "tags": [
+        "new",
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 10
+    },
+    {
+      "title": "Kids: Storytime!",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "10:30am - 11:00am",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/14660971",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 10
+    },
+    {
+      "title": "Kids: Baby Storytime",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "11:30am - 12:00pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/14662405",
+      "tags": [
+        "family"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 11
+    },
+    {
+      "title": "Live Music Meditation: Tony Siqi Yun, Piano (Princeton University Concerts)",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "12:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/live-music-meditation-tony-siqi-yun-piano-princeton-university-concerts",
+      "tags": [
+        "new",
+        "culture"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 12
+    },
+    {
+      "title": "Kids: Baby Play Group",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "12:00pm - 1:00pm",
+      "location": "Princeton Public Library",
+      "url": "https://princetonlibrary.libnet.info/event/14662338",
+      "tags": [
+        "new",
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 12
+    },
+    {
+      "title": "You Can See Everything",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 9",
+      "timeLabel": "12:15 PM (OC)",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 12
+    },
+    {
+      "title": "I Play Rocky",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 9",
+      "timeLabel": "12:30 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 12
+    },
+    {
+      "title": "Poetry, Prose and the Black Print Tradition",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "1:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/poetry-prose-and-black-print-tradition",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 13
+    },
+    {
+      "title": "Moby Dick Reading Marathon",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "1:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/moby-dick-reading-marathon",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 13
+    },
+    {
+      "title": "Pace Center Summer Internships Drop-in",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "3:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/pace-center-summer-internships-drop-8",
+      "tags": [
+        "new"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 15
+    },
+    {
+      "title": "Fall 2026 End of Semester Showings in Dance",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "3:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fall-2026-end-semester-showings-dance-2",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 15
+    },
+    {
+      "title": "Kids & Teens: Homework Help",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "3:30pm - 6:00pm",
+      "location": "Princeton Public Library - CoLab Space",
+      "url": "https://princetonlibrary.libnet.info/event/17507800",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 15
+    },
+    {
+      "title": "I Play Rocky",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 9",
+      "timeLabel": "3:50 PM (OC)",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 15
+    },
+    {
+      "title": "Public lecture: Black Studies on 135th Street",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "4:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/public-lecture-black-studies-135th-street",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 16
+    },
+    {
+      "title": "English Conversation (virtual)",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "4:00pm - 5:30pm",
+      "location": "Virtual - Google Meet",
+      "url": "https://princetonlibrary.libnet.info/event/16837166",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 16
+    },
+    {
+      "title": "Kids & Teens: Code the Wild",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "4:00pm - 4:45pm",
+      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
+      "url": "https://princetonlibrary.libnet.info/event/17470026",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 16
+    },
+    {
+      "title": "Paper Tiger",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 9",
+      "timeLabel": "4:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 16
+    },
+    {
+      "title": "Fung Public Book Talk | Julia Elyachar: On the Semicivilized Coloniality, Finance, and Embodied Sovereignty in Cairo",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "4:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fung-public-book-talk-julia-elyachar-semicivilized-coloniality-finance-and-embodied",
+      "tags": [
+        "family"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 16
+    },
+    {
+      "title": "YDSA Weekly Meeting",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "5:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/ydsa-weekly-meeting-20",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 17
+    },
+    {
+      "title": "Tony Siqi Yun, Piano (Princeton University Concerts)",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "6:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/tony-siqi-yun-piano-princeton-university-concerts",
+      "tags": [
+        "new",
+        "culture"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 18
+    },
+    {
+      "title": "Women's Ice Hockey vs Penn State",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "6:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/womens-ice-hockey-vs-penn-state",
+      "tags": [],
+      "isoDate": "2026-12-09",
+      "startHour": 18
+    },
+    {
+      "title": "MPP 213: Final Chamber Music Concert",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "6:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/mpp-213-final-chamber-music-concert",
+      "tags": [
+        "new",
+        "culture"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 18
+    },
+    {
+      "title": "Learn English at the Library (High Beginner)",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "6:00pm - 7:30pm",
+      "location": "Princeton Public Library - Tower Room",
+      "url": "https://princetonlibrary.libnet.info/event/17154702",
+      "tags": [
+        "new",
+        "culture",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 18
+    },
+    {
+      "title": "Candlelight Service of Lessons & Carols",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "7:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/candlelight-service-lessons-carols",
+      "tags": [
+        "culture"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 19
+    },
+    {
+      "title": "Home Alone",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 9",
+      "timeLabel": "7:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=home-alone",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 19
+    },
+    {
+      "title": "Paper Tiger",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 9",
+      "timeLabel": "7:15 PM (OC)",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 19
+    },
+    {
+      "title": "Zoning Board of Adjustment Meeting - Virtual",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 9, 2026",
+      "timeLabel": "07:30 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7805",
+      "tags": [
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 19
+    },
+    {
+      "title": "Princeton Christian Fellowship Bible studies",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "8:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/princeton-christian-fellowship-bible-studies-20",
+      "tags": [],
+      "isoDate": "2026-12-09",
+      "startHour": 20
+    },
+    {
+      "title": "Tony Siqi Yun, Piano (Princeton University Concerts)",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "8:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/tony-siqi-yun-piano-princeton-university-concerts-0",
+      "tags": [
+        "new",
+        "culture"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 20
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-02",
-      "label": "Dec 2",
-      "weekday": "Wed",
-      "count": 37
-    },
     {
       "iso": "2026-12-03",
       "label": "Dec 3",
@@ -2439,7 +2357,7 @@
       "iso": "2026-12-04",
       "label": "Dec 4",
       "weekday": "Fri",
-      "count": 17
+      "count": 16
     },
     {
       "iso": "2026-12-05",
@@ -2463,7 +2381,13 @@
       "iso": "2026-12-08",
       "label": "Dec 8",
       "weekday": "Tue",
-      "count": 24
+      "count": 26
+    },
+    {
+      "iso": "2026-12-09",
+      "label": "Dec 9",
+      "weekday": "Wed",
+      "count": 30
     }
   ],
   "windowDays": 7,
@@ -2473,7 +2397,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Sunny, 50F"
+      "detail": "Mostly Sunny, 55F"
     },
     {
       "name": "Princeton University Events",
@@ -2490,14 +2414,14 @@
     {
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
-      "status": "error",
-      "detail": "fetch failed"
+      "status": "ok",
+      "detail": "9 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "46 showtimes"
+      "detail": "40 showtimes"
     }
   ]
 }
