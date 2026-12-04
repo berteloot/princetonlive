@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T09:39:56.204Z",
+  "generatedAt": "2026-12-04T20:48:09.819Z",
   "weather": {
-    "temperature": 39,
+    "temperature": 63,
     "shortForecast": "Mostly Cloudy",
-    "wind": "0 mph ",
-    "detailedForecast": "Mostly cloudy, with a low around 39. West wind around 0 mph.",
+    "wind": "5 mph E",
+    "detailedForecast": "Mostly cloudy. High near 63, with temperatures falling to around 54 in the afternoon. East wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -106,20 +106,6 @@
       ],
       "isoDate": "2026-12-04",
       "startHour": 14
-    },
-    {
-      "title": "You Can See Everything",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 4",
-      "timeLabel": "3:30 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 15
     },
     {
       "title": "I Play Rocky",
@@ -1257,6 +1243,19 @@
       "startHour": 14
     },
     {
+      "title": "Council Virtual Closed Session-**TIME CHANGE**",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 8, 2026",
+      "timeLabel": "02:30 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7916",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-08",
+      "startHour": 14
+    },
+    {
       "title": "Kids: Tinker Tuesday: Magna-Tiles",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 08",
@@ -1281,19 +1280,6 @@
       "url": "https://princetonlibrary.libnet.info/event/17480007",
       "tags": [
         "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-08",
-      "startHour": 15
-    },
-    {
-      "title": "Council Virtual Closed Session",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 8, 2026",
-      "timeLabel": "03:30 PM - 11:59 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7916",
-      "tags": [
         "practical"
       ],
       "isoDate": "2026-12-08",
@@ -1776,6 +1762,20 @@
       "startHour": 16
     },
     {
+      "title": "MPP 213: Final Chamber Music Concert",
+      "source": "Princeton University",
+      "dateLabel": "Dec 9",
+      "timeLabel": "4:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/mpp-213-final-chamber-music-concert",
+      "tags": [
+        "new",
+        "culture"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 16
+    },
+    {
       "title": "YDSA Weekly Meeting",
       "source": "Princeton University",
       "dateLabel": "Dec 9",
@@ -1822,20 +1822,6 @@
       "location": "Princeton campus",
       "url": "https://www.princeton.edu/events/2026/womens-ice-hockey-vs-penn-state",
       "tags": [],
-      "isoDate": "2026-12-09",
-      "startHour": 18
-    },
-    {
-      "title": "MPP 213: Final Chamber Music Concert",
-      "source": "Princeton University",
-      "dateLabel": "Dec 9",
-      "timeLabel": "6:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mpp-213-final-chamber-music-concert",
-      "tags": [
-        "new",
-        "culture"
-      ],
       "isoDate": "2026-12-09",
       "startHour": 18
     },
@@ -2186,6 +2172,19 @@
       "startHour": 17
     },
     {
+      "title": "NSBE Pset & Chill",
+      "source": "Princeton University",
+      "dateLabel": "Dec 10",
+      "timeLabel": "5:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/nsbe-pset-chill",
+      "tags": [
+        "culture"
+      ],
+      "isoDate": "2026-12-10",
+      "startHour": 17
+    },
+    {
       "title": "U.S. Citizenship Test Prep Course",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 10",
@@ -2265,7 +2264,7 @@
       "iso": "2026-12-04",
       "label": "Dec 4",
       "weekday": "Fri",
-      "count": 16
+      "count": 15
     },
     {
       "iso": "2026-12-05",
@@ -2301,7 +2300,7 @@
       "iso": "2026-12-10",
       "label": "Dec 10",
       "weekday": "Thu",
-      "count": 21
+      "count": 22
     }
   ],
   "windowDays": 7,
@@ -2311,7 +2310,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Cloudy, 39F"
+      "detail": "Mostly Cloudy, 63F"
     },
     {
       "name": "Princeton University Events",
@@ -2335,7 +2334,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "36 showtimes"
+      "detail": "35 showtimes"
     }
   ]
 }
