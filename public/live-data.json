@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T11:54:38.282Z",
+  "generatedAt": "2026-12-05T20:27:44.506Z",
   "weather": {
     "temperature": 67,
-    "shortForecast": "Patchy Fog then Partly Sunny",
-    "wind": "5 to 10 mph W",
-    "detailedForecast": "Patchy fog before 10am. Partly sunny. High near 67, with temperatures falling to around 61 in the afternoon. West wind 5 to 10 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
+    "shortForecast": "Partly Sunny",
+    "wind": "10 mph NW",
+    "detailedForecast": "Partly sunny. High near 67, with temperatures falling to around 61 in the afternoon. Northwest wind around 10 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -52,20 +52,6 @@
       "startHour": 10
     },
     {
-      "title": "The Muppet Christmas Carol",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 5",
-      "timeLabel": "10:00 AM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=muppet-christmas-carol",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 10
-    },
-    {
       "title": "Kids: Saturday Storytime!",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 05",
@@ -108,20 +94,6 @@
       "startHour": 11
     },
     {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 5",
-      "timeLabel": "12:50 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 12
-    },
-    {
       "title": "Guided tour: The Art of Japanese Publishing",
       "source": "Princeton University",
       "dateLabel": "Dec 5",
@@ -147,20 +119,6 @@
         "new",
         "family",
         "culture"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 13
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 5",
-      "timeLabel": "1:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
       ],
       "isoDate": "2026-12-05",
       "startHour": 13
@@ -514,7 +472,7 @@
       "source": "Princeton Public Library",
       "dateLabel": "Dec 06",
       "timeLabel": "2:00pm - 3:00pm",
-      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
+      "location": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/event/17875610",
       "tags": [
         "family",
@@ -1039,19 +997,6 @@
       "location": "Princeton campus",
       "url": "https://www.princeton.edu/events/2026/take-care",
       "tags": [],
-      "isoDate": "2026-12-08",
-      "startHour": 14
-    },
-    {
-      "title": "Council Virtual Closed Session-**TIME CHANGE**",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 8, 2026",
-      "timeLabel": "02:30 PM - 11:59 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7916",
-      "tags": [
-        "practical"
-      ],
       "isoDate": "2026-12-08",
       "startHour": 14
     },
@@ -1642,19 +1587,6 @@
       "startHour": 18
     },
     {
-      "title": "Leighton Listens",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 9, 2026",
-      "timeLabel": "06:00 PM - 07:30 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=8149",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-09",
-      "startHour": 18
-    },
-    {
       "title": "Mapathon",
       "source": "Princeton University",
       "dateLabel": "Dec 9",
@@ -1702,20 +1634,6 @@
       "tags": [
         "culture",
         "rain"
-      ],
-      "isoDate": "2026-12-09",
-      "startHour": 19
-    },
-    {
-      "title": "Zoning Board of Adjustment Meeting - Virtual",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 9, 2026",
-      "timeLabel": "07:30 PM - 11:59 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7805",
-      "tags": [
-        "rain",
-        "practical"
       ],
       "isoDate": "2026-12-09",
       "startHour": 19
@@ -2174,7 +2092,7 @@
       "iso": "2026-12-05",
       "label": "Dec 5",
       "weekday": "Sat",
-      "count": 27
+      "count": 24
     },
     {
       "iso": "2026-12-06",
@@ -2192,13 +2110,13 @@
       "iso": "2026-12-08",
       "label": "Dec 8",
       "weekday": "Tue",
-      "count": 26
+      "count": 25
     },
     {
       "iso": "2026-12-09",
       "label": "Dec 9",
       "weekday": "Wed",
-      "count": 33
+      "count": 31
     },
     {
       "iso": "2026-12-10",
@@ -2220,7 +2138,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Patchy Fog then Partly Sunny, 67F"
+      "detail": "Partly Sunny, 67F"
     },
     {
       "name": "Princeton University Events",
@@ -2237,14 +2155,14 @@
     {
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
-      "status": "ok",
-      "detail": "11 calendar items"
+      "status": "error",
+      "detail": "fetch failed"
     },
     {
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "32 showtimes"
+      "detail": "29 showtimes"
     }
   ]
 }
