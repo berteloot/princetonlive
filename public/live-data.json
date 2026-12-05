@@ -1,54 +1,15 @@
 {
-  "generatedAt": "2026-12-04T20:48:09.819Z",
+  "generatedAt": "2026-12-05T02:54:06.129Z",
   "weather": {
-    "temperature": 63,
-    "shortForecast": "Mostly Cloudy",
-    "wind": "5 mph E",
-    "detailedForecast": "Mostly cloudy. High near 63, with temperatures falling to around 54 in the afternoon. East wind around 5 mph.",
+    "temperature": 49,
+    "shortForecast": "Rain Showers",
+    "wind": "0 to 5 mph S",
+    "detailedForecast": "Rain showers and patchy fog. Cloudy, with a low around 49. South wind 0 to 5 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Site: Exhibition by Carlos Agredano",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "7:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-18",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 7
-    },
-    {
-      "title": "Lives Well Lived",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "8:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/lives-well-lived-0",
-      "tags": [],
-      "isoDate": "2026-12-04",
-      "startHour": 8
-    },
-    {
-      "title": "AI² Skill Sharing Session",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "10:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/ai2-skill-sharing-session",
-      "tags": [
-        "culture"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 10
-    },
     {
       "title": "Job Seekers: The Power of the Growth Mindset",
       "source": "Princeton Public Library",
@@ -62,21 +23,6 @@
       ],
       "isoDate": "2026-12-04",
       "startHour": 10
-    },
-    {
-      "title": "Fall 2026 End of Semester Showings in Dance",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "11:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/fall-2026-end-semester-showings-dance-1",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 11
     },
     {
       "title": "Building Little Readers",
@@ -106,109 +52,6 @@
       ],
       "isoDate": "2026-12-04",
       "startHour": 14
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 4",
-      "timeLabel": "4:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 16
-    },
-    {
-      "title": "Wind and Early Greek Architecture: a fluid dynamic approach to building Orientation and Design",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "4:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/wind-and-early-greek-architecture-fluid-dynamic-approach-building-orientation-and",
-      "tags": [
-        "new"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 16
-    },
-    {
-      "title": "Competitive Programming Club",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "5:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/competitive-programming-club-9",
-      "tags": [],
-      "isoDate": "2026-12-04",
-      "startHour": 17
-    },
-    {
-      "title": "Men's Squash vs Western",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "6:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mens-squash-vs-western",
-      "tags": [],
-      "isoDate": "2026-12-04",
-      "startHour": 18
-    },
-    {
-      "title": "Men's Ice Hockey vs Clarkson",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "7:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mens-ice-hockey-vs-clarkson",
-      "tags": [],
-      "isoDate": "2026-12-04",
-      "startHour": 19
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 4",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 19
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 4",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 19
-    },
-    {
-      "title": "Betrayal by Harold Pinter",
-      "source": "Princeton University",
-      "dateLabel": "Dec 4",
-      "timeLabel": "8:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/betrayal-harold-pinter",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 20
     },
     {
       "title": "Lives Well Lived",
@@ -2264,7 +2107,7 @@
       "iso": "2026-12-04",
       "label": "Dec 4",
       "weekday": "Fri",
-      "count": 15
+      "count": 3
     },
     {
       "iso": "2026-12-05",
@@ -2310,7 +2153,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Cloudy, 63F"
+      "detail": "Rain Showers, 49F"
     },
     {
       "name": "Princeton University Events",
@@ -2334,7 +2177,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "35 showtimes"
+      "detail": "32 showtimes"
     }
   ]
 }
