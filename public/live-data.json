@@ -1,58 +1,15 @@
 {
-  "generatedAt": "2026-12-05T02:54:06.129Z",
+  "generatedAt": "2026-12-05T11:54:38.282Z",
   "weather": {
-    "temperature": 49,
-    "shortForecast": "Rain Showers",
-    "wind": "0 to 5 mph S",
-    "detailedForecast": "Rain showers and patchy fog. Cloudy, with a low around 49. South wind 0 to 5 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+    "temperature": 67,
+    "shortForecast": "Patchy Fog then Partly Sunny",
+    "wind": "5 to 10 mph W",
+    "detailedForecast": "Patchy fog before 10am. Partly sunny. High near 67, with temperatures falling to around 61 in the afternoon. West wind 5 to 10 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Job Seekers: The Power of the Growth Mindset",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 04",
-      "timeLabel": "10:00am - 12:00pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/17723149",
-      "tags": [
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 10
-    },
-    {
-      "title": "Building Little Readers",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 04",
-      "timeLabel": "12:00pm - 1:00pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/17737686",
-      "tags": [
-        "family",
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 12
-    },
-    {
-      "title": "English Conversation (in person)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 04",
-      "timeLabel": "2:00pm - 3:30pm",
-      "location": "Princeton Public Library - Quiet Room",
-      "url": "https://princetonlibrary.libnet.info/event/17236687",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-04",
-      "startHour": 14
-    },
     {
       "title": "Lives Well Lived",
       "source": "Princeton University",
@@ -2100,15 +2057,119 @@
       ],
       "isoDate": "2026-12-10",
       "startHour": 20
+    },
+    {
+      "title": "Site: Exhibition by Carlos Agredano",
+      "source": "Princeton University",
+      "dateLabel": "Dec 11",
+      "timeLabel": "7:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-25",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-11",
+      "startHour": 7
+    },
+    {
+      "title": "Arts at Work: Script to Screen",
+      "source": "Princeton University",
+      "dateLabel": "Dec 11",
+      "timeLabel": "9:30 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/arts-work-script-screen",
+      "tags": [
+        "new",
+        "culture",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-11",
+      "startHour": 9
+    },
+    {
+      "title": "Job Seekers: Career Coach Panel Discussion",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 11",
+      "timeLabel": "10:00am - 12:00pm",
+      "location": "Princeton Public Library - Community Room",
+      "url": "https://princetonlibrary.libnet.info/event/17723215",
+      "tags": [
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-11",
+      "startHour": 10
+    },
+    {
+      "title": "30 Minutes Towards Better Bibliographies and Footnotes! (online)",
+      "source": "Princeton University",
+      "dateLabel": "Dec 11",
+      "timeLabel": "12:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/30-minutes-towards-better-bibliographies-and-footnotes-online-7",
+      "tags": [
+        "rain"
+      ],
+      "isoDate": "2026-12-11",
+      "startHour": 12
+    },
+    {
+      "title": "Fall 2026 End of Semester Showings in Dance",
+      "source": "Princeton University",
+      "dateLabel": "Dec 11",
+      "timeLabel": "1:20 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fall-2026-end-semester-showings-dance-3",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-11",
+      "startHour": 13
+    },
+    {
+      "title": "Boba and Matcha Study Break",
+      "source": "Princeton University",
+      "dateLabel": "Dec 11",
+      "timeLabel": "1:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/boba-and-matcha-study-break",
+      "tags": [],
+      "isoDate": "2026-12-11",
+      "startHour": 13
+    },
+    {
+      "title": "English Conversation (in person)",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 11",
+      "timeLabel": "2:00pm - 3:30pm",
+      "location": "Princeton Public Library - Quiet Room",
+      "url": "https://princetonlibrary.libnet.info/event/17236688",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-11",
+      "startHour": 14
+    },
+    {
+      "title": "Caroline Heffern Talk - Council on Foreign Relations",
+      "source": "Princeton University",
+      "dateLabel": "Dec 11",
+      "timeLabel": "3:45 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/caroline-heffern-talk-council-foreign-relations",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-11",
+      "startHour": 15
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-04",
-      "label": "Dec 4",
-      "weekday": "Fri",
-      "count": 3
-    },
     {
       "iso": "2026-12-05",
       "label": "Dec 5",
@@ -2144,6 +2205,12 @@
       "label": "Dec 10",
       "weekday": "Thu",
       "count": 22
+    },
+    {
+      "iso": "2026-12-11",
+      "label": "Dec 11",
+      "weekday": "Fri",
+      "count": 8
     }
   ],
   "windowDays": 7,
@@ -2153,7 +2220,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Rain Showers, 49F"
+      "detail": "Patchy Fog then Partly Sunny, 67F"
     },
     {
       "name": "Princeton University Events",
