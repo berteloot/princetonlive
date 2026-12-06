@@ -1,13 +1,21 @@
 {
-  "generatedAt": "2026-12-06T11:51:20.532Z",
+  "generatedAt": "2026-12-06T20:28:51.587Z",
   "weather": {
     "temperature": 52,
     "shortForecast": "Cloudy",
-    "wind": "5 to 10 mph E",
-    "detailedForecast": "Cloudy, with a high near 52. East wind 5 to 10 mph.",
+    "wind": "5 mph E",
+    "detailedForecast": "Cloudy, with a high near 52. East wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b98f5ba1801fd14d38a3540f557b20658546ff49.001.1",
+      "event": "Wind Advisory",
+      "headline": "Wind Advisory issued December 6 at 1:32PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+      "severity": "Moderate",
+      "url": null
+    }
+  ],
   "alertsAvailable": true,
   "events": [
     {
@@ -87,34 +95,6 @@
       "location": "Princeton campus",
       "url": "https://www.princeton.edu/events/2026/major-matchmaking-and-melt",
       "tags": [],
-      "isoDate": "2026-12-06",
-      "startHour": 13
-    },
-    {
-      "title": "The Lion in Winter",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 6",
-      "timeLabel": "1:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=lion-in-winter",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 13
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 6",
-      "timeLabel": "1:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
       "isoDate": "2026-12-06",
       "startHour": 13
     },
@@ -1938,7 +1918,7 @@
       "iso": "2026-12-06",
       "label": "Dec 6",
       "weekday": "Sun",
-      "count": 19
+      "count": 17
     },
     {
       "iso": "2026-12-07",
@@ -2008,7 +1988,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "26 showtimes"
+      "detail": "24 showtimes"
     }
   ]
 }
