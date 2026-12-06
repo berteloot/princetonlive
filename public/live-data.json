@@ -1,56 +1,15 @@
 {
-  "generatedAt": "2026-12-05T20:27:44.506Z",
+  "generatedAt": "2026-12-06T02:19:11.823Z",
   "weather": {
-    "temperature": 67,
-    "shortForecast": "Partly Sunny",
-    "wind": "10 mph NW",
-    "detailedForecast": "Partly sunny. High near 67, with temperatures falling to around 61 in the afternoon. Northwest wind around 10 mph.",
+    "temperature": 41,
+    "shortForecast": "Mostly Cloudy",
+    "wind": "5 mph N",
+    "detailedForecast": "Mostly cloudy, with a low around 41. North wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Lives Well Lived",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "8:30 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/lives-well-lived-1",
-      "tags": [],
-      "isoDate": "2026-12-05",
-      "startHour": 8
-    },
-    {
-      "title": "Site: Exhibition by Carlos Agredano",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "9:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-19",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 9
-    },
-    {
-      "title": "Holiday Lecture",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "10:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/holiday-lecture",
-      "tags": [
-        "new",
-        "family",
-        "culture"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 10
-    },
     {
       "title": "Kids: Saturday Storytime!",
       "source": "Princeton Public Library",
@@ -94,80 +53,6 @@
       "startHour": 11
     },
     {
-      "title": "Guided tour: The Art of Japanese Publishing",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "1:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/guided-tour-art-japanese-publishing-9",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 13
-    },
-    {
-      "title": "Holiday Lecture",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "1:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/holiday-lecture-0",
-      "tags": [
-        "new",
-        "family",
-        "culture"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 13
-    },
-    {
-      "title": "Baha'i Devotional Gathering",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "2:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/bahai-devotional-gathering-3",
-      "tags": [
-        "culture"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 14
-    },
-    {
-      "title": "Black Theater Initiative: Directing Workshop with Lileana Blain-Cruz '06",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "2:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/black-theater-initiative-directing-workshop-lileana-blain-cruz-06",
-      "tags": [
-        "new",
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 14
-    },
-    {
-      "title": "Betrayal by Harold Pinter",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "2:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/betrayal-harold-pinter-1",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 14
-    },
-    {
       "title": "Kids: Spanish Storytime",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 05",
@@ -195,154 +80,6 @@
       ],
       "isoDate": "2026-12-05",
       "startHour": 14
-    },
-    {
-      "title": "You Can See Everything",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 5",
-      "timeLabel": "3:30 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 15
-    },
-    {
-      "title": "Glee Club: Handel Messiah: Part 1 & Britten A Ceremony of Carols",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "4:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/glee-club-handel-messiah-part-1-britten-ceremony-carols",
-      "tags": [
-        "new",
-        "culture"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 16
-    },
-    {
-      "title": "Tango Practica",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "4:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/tango-practica-24",
-      "tags": [],
-      "isoDate": "2026-12-05",
-      "startHour": 16
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 5",
-      "timeLabel": "4:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 16
-    },
-    {
-      "title": "SJP Poetry Night",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "5:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/sjp-poetry-night",
-      "tags": [
-        "family",
-        "culture"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 17
-    },
-    {
-      "title": "Men's Ice Hockey vs St. Lawrence",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "7:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mens-ice-hockey-vs-st-lawrence",
-      "tags": [],
-      "isoDate": "2026-12-05",
-      "startHour": 19
-    },
-    {
-      "title": "Magic: The Gathering Club Meeting",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "7:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/magic-gathering-club-meeting-12",
-      "tags": [
-        "new",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 19
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 5",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 19
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 5",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 19
-    },
-    {
-      "title": "Betrayal by Harold Pinter",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "8:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/betrayal-harold-pinter-2",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 20
-    },
-    {
-      "title": "Liars' Club meeting",
-      "source": "Princeton University",
-      "dateLabel": "Dec 5",
-      "timeLabel": "8:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/liars-club-meeting-11",
-      "tags": [
-        "rain"
-      ],
-      "isoDate": "2026-12-05",
-      "startHour": 20
     },
     {
       "title": "Adult Winter Reading Program",
@@ -1001,6 +738,19 @@
       "startHour": 14
     },
     {
+      "title": "Council Virtual Closed Session-**TIME CHANGE**",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 8, 2026",
+      "timeLabel": "02:30 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7916",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-08",
+      "startHour": 14
+    },
+    {
       "title": "Kids: Tinker Tuesday: Magna-Tiles",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 08",
@@ -1587,6 +1337,19 @@
       "startHour": 18
     },
     {
+      "title": "Leighton Listens",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 9, 2026",
+      "timeLabel": "06:00 PM - 07:30 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=8149",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 18
+    },
+    {
       "title": "Mapathon",
       "source": "Princeton University",
       "dateLabel": "Dec 9",
@@ -1634,6 +1397,20 @@
       "tags": [
         "culture",
         "rain"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 19
+    },
+    {
+      "title": "Zoning Board of Adjustment Meeting - Virtual",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 9, 2026",
+      "timeLabel": "07:30 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7805",
+      "tags": [
+        "rain",
+        "practical"
       ],
       "isoDate": "2026-12-09",
       "startHour": 19
@@ -2092,7 +1869,7 @@
       "iso": "2026-12-05",
       "label": "Dec 5",
       "weekday": "Sat",
-      "count": 24
+      "count": 5
     },
     {
       "iso": "2026-12-06",
@@ -2110,13 +1887,13 @@
       "iso": "2026-12-08",
       "label": "Dec 8",
       "weekday": "Tue",
-      "count": 25
+      "count": 26
     },
     {
       "iso": "2026-12-09",
       "label": "Dec 9",
       "weekday": "Wed",
-      "count": 31
+      "count": 33
     },
     {
       "iso": "2026-12-10",
@@ -2138,7 +1915,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Partly Sunny, 67F"
+      "detail": "Mostly Cloudy, 41F"
     },
     {
       "name": "Princeton University Events",
@@ -2155,14 +1932,14 @@
     {
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
-      "status": "error",
-      "detail": "fetch failed"
+      "status": "ok",
+      "detail": "11 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "29 showtimes"
+      "detail": "25 showtimes"
     }
   ]
 }
