@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T20:28:51.587Z",
+  "generatedAt": "2026-12-07T02:32:00.152Z",
   "weather": {
-    "temperature": 52,
-    "shortForecast": "Cloudy",
-    "wind": "5 mph E",
-    "detailedForecast": "Cloudy, with a high near 52. East wind around 5 mph.",
+    "temperature": 51,
+    "shortForecast": "Rain",
+    "wind": "10 to 15 mph SE",
+    "detailedForecast": "Rain. Cloudy. Low around 51, with temperatures rising to around 60 overnight. Southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b98f5ba1801fd14d38a3540f557b20658546ff49.001.1",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab79e2c8ebdce301a18103f4ce85b23341c6932b.001.1",
       "event": "Wind Advisory",
-      "headline": "Wind Advisory issued December 6 at 1:32PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+      "headline": "Wind Advisory issued December 6 at 6:35PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
       "severity": "Moderate",
       "url": null
     }
@@ -33,32 +33,6 @@
       "startHour": 0
     },
     {
-      "title": "Site: Exhibition by Carlos Agredano",
-      "source": "Princeton University",
-      "dateLabel": "Dec 6",
-      "timeLabel": "9:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-20",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 9
-    },
-    {
-      "title": "Worship Service in the University Chapel",
-      "source": "Princeton University",
-      "dateLabel": "Dec 6",
-      "timeLabel": "11:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/worship-service-university-chapel-13",
-      "tags": [],
-      "isoDate": "2026-12-06",
-      "startHour": 11
-    },
-    {
       "title": "Writers Project Workshop",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 06",
@@ -71,47 +45,6 @@
       ],
       "isoDate": "2026-12-06",
       "startHour": 12
-    },
-    {
-      "title": "Guided tour: The Art of Japanese Publishing",
-      "source": "Princeton University",
-      "dateLabel": "Dec 6",
-      "timeLabel": "1:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/guided-tour-art-japanese-publishing-10",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 13
-    },
-    {
-      "title": "Major Matchmaking and Melt",
-      "source": "Princeton University",
-      "dateLabel": "Dec 6",
-      "timeLabel": "1:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/major-matchmaking-and-melt",
-      "tags": [],
-      "isoDate": "2026-12-06",
-      "startHour": 13
-    },
-    {
-      "title": "Betrayal by Harold Pinter",
-      "source": "Princeton University",
-      "dateLabel": "Dec 6",
-      "timeLabel": "2:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/betrayal-harold-pinter-0",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 14
     },
     {
       "title": "Kids: Make a Robot Workshop: Bristlebots",
@@ -143,20 +76,6 @@
       "startHour": 14
     },
     {
-      "title": "MUS 324: J.S. Bach and the Sacred Cantata Through Performance and Study",
-      "source": "Princeton University",
-      "dateLabel": "Dec 6",
-      "timeLabel": "3:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mus-324-js-bach-and-sacred-cantata-through-performance-and-study",
-      "tags": [
-        "new",
-        "culture"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 15
-    },
-    {
       "title": "Kids: Russian Book Club",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 06",
@@ -185,76 +104,6 @@
       ],
       "isoDate": "2026-12-06",
       "startHour": 16
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 6",
-      "timeLabel": "4:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 16
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 6",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 16
-    },
-    {
-      "title": "TERANGA: African Music Ensemble Winter Concert",
-      "source": "Princeton University",
-      "dateLabel": "Dec 6",
-      "timeLabel": "6:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/teranga-african-music-ensemble-winter-concert",
-      "tags": [
-        "new",
-        "culture"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 18
-    },
-    {
-      "title": "You Can See Everything",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 6",
-      "timeLabel": "7:05 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 19
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 6",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-06",
-      "startHour": 19
     },
     {
       "title": "Site: Exhibition by Carlos Agredano",
@@ -1918,7 +1767,7 @@
       "iso": "2026-12-06",
       "label": "Dec 6",
       "weekday": "Sun",
-      "count": 17
+      "count": 6
     },
     {
       "iso": "2026-12-07",
@@ -1964,7 +1813,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Cloudy, 52F"
+      "detail": "Rain, 51F"
     },
     {
       "name": "Princeton University Events",
@@ -1988,7 +1837,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "24 showtimes"
+      "detail": "20 showtimes"
     }
   ]
 }
