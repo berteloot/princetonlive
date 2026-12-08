@@ -1,131 +1,15 @@
 {
-  "generatedAt": "2026-12-08T04:21:46.121Z",
+  "generatedAt": "2026-12-08T18:20:45.051Z",
   "weather": {
-    "temperature": 32,
-    "shortForecast": "Clear",
-    "wind": "5 to 10 mph W",
-    "detailedForecast": "Clear, with a low around 32. West wind 5 to 10 mph.",
+    "temperature": 48,
+    "shortForecast": "Sunny",
+    "wind": "5 mph SW",
+    "detailedForecast": "Sunny, with a high near 48. Southwest wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Tech Help for Seniors",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "9:00am - 12:00pm",
-      "location": "Princeton Public Library - Tech Center",
-      "url": "https://princetonlibrary.libnet.info/event/17243085",
-      "tags": [
-        "new",
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 9
-    },
-    {
-      "title": "Kids: Playtime Fun: At the Market",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "10:30am - 12:00pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/14760974",
-      "tags": [
-        "new",
-        "family",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 10
-    },
-    {
-      "title": "English Conversation (in person)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "12:00pm - 1:30pm",
-      "location": "Princeton Public Library - Quiet Room",
-      "url": "https://princetonlibrary.libnet.info/event/16932167",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 12
-    },
-    {
-      "title": "Tech: Microsoft Excel for Beginners Part 2",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "1:00pm - 2:30pm",
-      "location": "Princeton Public Library - Tech Center",
-      "url": "https://princetonlibrary.libnet.info/event/17618419",
-      "tags": [
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 13
-    },
-    {
-      "title": "Library Reads",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "1:00pm - 2:00pm",
-      "location": "Virtual - Zoom Meeting",
-      "url": "https://princetonlibrary.libnet.info/event/16701721",
-      "tags": [
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 13
-    },
-    {
-      "title": "Kids & Teens: Homework Help",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "3:30pm - 6:00pm",
-      "location": "Princeton Public Library - CoLab Space",
-      "url": "https://princetonlibrary.libnet.info/event/17530966",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 15
-    },
-    {
-      "title": "Kids: eSTEAM Club: Weather",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "4:00pm - 5:00pm",
-      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
-      "url": "https://princetonlibrary.libnet.info/event/17870837",
-      "tags": [
-        "new",
-        "family",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 16
-    },
-    {
-      "title": "Catherine Project Weekly Book Discussion Series",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 07",
-      "timeLabel": "4:00pm - 5:30pm",
-      "location": "Princeton Public Library - Tower Room",
-      "url": "https://princetonlibrary.libnet.info/event/17155825",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-07",
-      "startHour": 16
-    },
     {
       "title": "Reading Period",
       "source": "Princeton University",
@@ -211,6 +95,20 @@
       "startHour": 10
     },
     {
+      "title": "Art: Princeton Sketchers",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 08",
+      "timeLabel": "10:30am - 12:30pm",
+      "location": "Princeton Public Library - Conference Room",
+      "url": "https://princetonlibrary.libnet.info/event/17590211",
+      "tags": [
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-08",
+      "startHour": 10
+    },
+    {
       "title": "Kids: Playtime Fun: At the Market",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 08",
@@ -221,20 +119,6 @@
         "new",
         "family",
         "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-08",
-      "startHour": 10
-    },
-    {
-      "title": "Art: Princeton Sketchers",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 08",
-      "timeLabel": "10:30am - 12:30pm",
-      "location": "Princeton Public Library - Conference Room",
-      "url": "https://princetonlibrary.libnet.info/event/17590211",
-      "tags": [
-        "culture",
         "practical"
       ],
       "isoDate": "2026-12-08",
@@ -746,19 +630,6 @@
       "startHour": 16
     },
     {
-      "title": "English Conversation (virtual)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 09",
-      "timeLabel": "4:00pm - 5:30pm",
-      "location": "Virtual - Google Meet",
-      "url": "https://princetonlibrary.libnet.info/event/16837166",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-09",
-      "startHour": 16
-    },
-    {
       "title": "Kids & Teens: Code the Wild",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 09",
@@ -767,6 +638,19 @@
       "url": "https://princetonlibrary.libnet.info/event/17470026",
       "tags": [
         "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-09",
+      "startHour": 16
+    },
+    {
+      "title": "English Conversation (virtual)",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 09",
+      "timeLabel": "4:00pm - 5:30pm",
+      "location": "Virtual - Google Meet",
+      "url": "https://princetonlibrary.libnet.info/event/16837166",
+      "tags": [
         "practical"
       ],
       "isoDate": "2026-12-09",
@@ -1125,21 +1009,6 @@
       "startHour": 13
     },
     {
-      "title": "MPP 321: Music Theater Composition & Arranging Concert",
-      "source": "Princeton University",
-      "dateLabel": "Dec 10",
-      "timeLabel": "1:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mpp-321-music-theater-composition-arranging-concert",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-10",
-      "startHour": 13
-    },
-    {
       "title": "Tech: Using Genealogy Databases",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 10",
@@ -1150,6 +1019,21 @@
         "family",
         "rain",
         "practical"
+      ],
+      "isoDate": "2026-12-10",
+      "startHour": 14
+    },
+    {
+      "title": "MPP 321: Music Theater Composition & Arranging Concert",
+      "source": "Princeton University",
+      "dateLabel": "Dec 10",
+      "timeLabel": "2:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/mpp-321-music-theater-composition-arranging-concert",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
       ],
       "isoDate": "2026-12-10",
       "startHour": 14
@@ -1238,6 +1122,21 @@
       "startHour": 17
     },
     {
+      "title": "U.S. Citizenship Test Prep Course",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 10",
+      "timeLabel": "6:00pm - 8:00pm",
+      "location": "Zoom - Zoom",
+      "url": "https://princetonlibrary.libnet.info/event/17235600",
+      "tags": [
+        "new",
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-10",
+      "startHour": 18
+    },
+    {
       "title": "Author: Alex Dawson",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 10",
@@ -1247,21 +1146,6 @@
       "tags": [
         "new",
         "family",
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-10",
-      "startHour": 18
-    },
-    {
-      "title": "U.S. Citizenship Test Prep Course",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 10",
-      "timeLabel": "6:00pm - 8:00pm",
-      "location": "Zoom - Zoom",
-      "url": "https://princetonlibrary.libnet.info/event/17235600",
-      "tags": [
-        "new",
         "culture",
         "practical"
       ],
@@ -1509,6 +1393,20 @@
       "startHour": 13
     },
     {
+      "title": "Teens: Go Between Club",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 12",
+      "timeLabel": "2:00pm - 3:00pm",
+      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
+      "url": "https://princetonlibrary.libnet.info/event/18123802",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-12",
+      "startHour": 14
+    },
+    {
       "title": "Kids & Teens: Drop-In Chess Sessions",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 12",
@@ -1533,6 +1431,19 @@
       "tags": [],
       "isoDate": "2026-12-12",
       "startHour": 16
+    },
+    {
+      "title": "Pagsa meet and mingle",
+      "source": "Princeton University",
+      "dateLabel": "Dec 12",
+      "timeLabel": "5:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/pagsa-meet-and-mingle",
+      "tags": [
+        "culture"
+      ],
+      "isoDate": "2026-12-12",
+      "startHour": 17
     },
     {
       "title": "Magic: The Gathering Club Meeting",
@@ -1698,15 +1609,180 @@
       ],
       "isoDate": "2026-12-13",
       "startHour": 18
+    },
+    {
+      "title": "Site: Exhibition by Carlos Agredano",
+      "source": "Princeton University",
+      "dateLabel": "Dec 14",
+      "timeLabel": "7:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-28",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 7
+    },
+    {
+      "title": "Fall 2026 Painting & Drawing Classes Show",
+      "source": "Princeton University",
+      "dateLabel": "Dec 14",
+      "timeLabel": "9:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fall-2026-painting-drawing-classes-show-4",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 9
+    },
+    {
+      "title": "Tech Help for Seniors",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "9:00am - 12:00pm",
+      "location": "Princeton Public Library - Tech Center",
+      "url": "https://princetonlibrary.libnet.info/event/17243086",
+      "tags": [
+        "new",
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 9
+    },
+    {
+      "title": "Kids: Storytime with Jeff",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "10:30am - 11:00am",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/16973250",
+      "tags": [
+        "family",
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 10
+    },
+    {
+      "title": "English Conversation (in person)",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "12:00pm - 1:30pm",
+      "location": "Princeton Public Library - Quiet Room",
+      "url": "https://princetonlibrary.libnet.info/event/16932170",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 12
+    },
+    {
+      "title": "Tech: Creating with Canva",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "1:00pm - 2:30pm",
+      "location": "Princeton Public Library - Tech Center",
+      "url": "https://princetonlibrary.libnet.info/event/17975893",
+      "tags": [
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 13
+    },
+    {
+      "title": "Kids & Teens: Homework Help",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "3:30pm - 6:00pm",
+      "location": "Princeton Public Library - CoLab Space",
+      "url": "https://princetonlibrary.libnet.info/event/17530967",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 15
+    },
+    {
+      "title": "Catherine Project Weekly Book Discussion Series",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "4:00pm - 5:30pm",
+      "location": "Partner Zoom",
+      "url": "https://princetonlibrary.libnet.info/event/17155826",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 16
+    },
+    {
+      "title": "Kids: eSTEAM Club: Animal Behavior",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "4:00pm - 5:00pm",
+      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
+      "url": "https://princetonlibrary.libnet.info/event/17875611",
+      "tags": [
+        "new",
+        "family",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 16
+    },
+    {
+      "title": "Workshop: Writers Room Poets",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "7:00pm - 8:35pm",
+      "location": "Virtual - Zoom Webinar",
+      "url": "https://princetonlibrary.libnet.info/event/15430644",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 19
+    },
+    {
+      "title": "Council Meeting",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 14, 2026",
+      "timeLabel": "07:00 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7944",
+      "tags": [
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 19
+    },
+    {
+      "title": "PCF Frosh Bible study",
+      "source": "Princeton University",
+      "dateLabel": "Dec 14",
+      "timeLabel": "7:45 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/pcf-frosh-bible-study-11",
+      "tags": [
+        "new"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 19
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-07",
-      "label": "Dec 7",
-      "weekday": "Mon",
-      "count": 8
-    },
     {
       "iso": "2026-12-08",
       "label": "Dec 8",
@@ -1735,13 +1811,19 @@
       "iso": "2026-12-12",
       "label": "Dec 12",
       "weekday": "Sat",
-      "count": 11
+      "count": 13
     },
     {
       "iso": "2026-12-13",
       "label": "Dec 13",
       "weekday": "Sun",
       "count": 8
+    },
+    {
+      "iso": "2026-12-14",
+      "label": "Dec 14",
+      "weekday": "Mon",
+      "count": 12
     }
   ],
   "windowDays": 7,
@@ -1751,7 +1833,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Clear, 32F"
+      "detail": "Sunny, 48F"
     },
     {
       "name": "Princeton University Events",
@@ -1775,7 +1857,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "17 showtimes"
+      "detail": "18 showtimes"
     }
   ]
 }
