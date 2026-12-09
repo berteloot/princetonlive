@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T05:41:42.740Z",
+  "generatedAt": "2026-12-09T20:53:47.143Z",
   "weather": {
-    "temperature": 30,
-    "shortForecast": "Mostly Clear",
-    "wind": "5 mph SW",
-    "detailedForecast": "Mostly clear, with a low around 30. Southwest wind around 5 mph.",
+    "temperature": 49,
+    "shortForecast": "Sunny",
+    "wind": "0 to 5 mph NW",
+    "detailedForecast": "Sunny, with a high near 49. Northwest wind 0 to 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -112,34 +112,6 @@
       "startHour": 12
     },
     {
-      "title": "You Can See Everything",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 9",
-      "timeLabel": "12:15 PM (OC)",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=you-can-see-everything",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-09",
-      "startHour": 12
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 9",
-      "timeLabel": "12:30 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-09",
-      "startHour": 12
-    },
-    {
       "title": "Poetry, Prose and the Black Print Tradition",
       "source": "Princeton University",
       "dateLabel": "Dec 9",
@@ -206,20 +178,6 @@
       "tags": [
         "family",
         "practical"
-      ],
-      "isoDate": "2026-12-09",
-      "startHour": 15
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 9",
-      "timeLabel": "3:50 PM (OC)",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
       ],
       "isoDate": "2026-12-09",
       "startHour": 15
@@ -433,20 +391,6 @@
       "tags": [
         "culture",
         "rain"
-      ],
-      "isoDate": "2026-12-09",
-      "startHour": 19
-    },
-    {
-      "title": "Zoning Board of Adjustment Meeting - Virtual",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 9, 2026",
-      "timeLabel": "07:30 PM - 11:59 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7805",
-      "tags": [
-        "rain",
-        "practical"
       ],
       "isoDate": "2026-12-09",
       "startHour": 19
@@ -1086,6 +1030,17 @@
       "startHour": 13
     },
     {
+      "title": "KS Christmas Arch",
+      "source": "Princeton University",
+      "dateLabel": "Dec 12",
+      "timeLabel": "1:45 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/ks-christmas-arch",
+      "tags": [],
+      "isoDate": "2026-12-12",
+      "startHour": 13
+    },
+    {
       "title": "Teens: Go Between Club",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 12",
@@ -1160,6 +1115,19 @@
       "timeLabel": "5:00 PM",
       "location": "Princeton campus",
       "url": "https://www.princeton.edu/events/2026/pagsa-meet-and-mingle",
+      "tags": [
+        "culture"
+      ],
+      "isoDate": "2026-12-12",
+      "startHour": 17
+    },
+    {
+      "title": "Pagsa meet and mingle",
+      "source": "Princeton University",
+      "dateLabel": "Dec 12",
+      "timeLabel": "5:30 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/pagsa-meet-and-mingle-0",
       "tags": [
         "culture"
       ],
@@ -1911,7 +1879,7 @@
       "iso": "2026-12-09",
       "label": "Dec 9",
       "weekday": "Wed",
-      "count": 34
+      "count": 30
     },
     {
       "iso": "2026-12-10",
@@ -1929,7 +1897,7 @@
       "iso": "2026-12-12",
       "label": "Dec 12",
       "weekday": "Sat",
-      "count": 19
+      "count": 21
     },
     {
       "iso": "2026-12-13",
@@ -1957,7 +1925,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Clear, 30F"
+      "detail": "Sunny, 49F"
     },
     {
       "name": "Princeton University Events",
@@ -1975,13 +1943,13 @@
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
       "status": "ok",
-      "detail": "11 calendar items"
+      "detail": "10 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "47 showtimes"
+      "detail": "44 showtimes"
     }
   ]
 }
