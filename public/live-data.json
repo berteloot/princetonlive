@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T05:50:56.306Z",
+  "generatedAt": "2026-12-11T23:26:05.426Z",
   "weather": {
-    "temperature": 36,
-    "shortForecast": "Scattered Rain Showers",
-    "wind": "0 to 5 mph N",
-    "detailedForecast": "Scattered rain showers before 4am. Mostly cloudy, with a low around 36. North wind 0 to 5 mph.",
+    "temperature": 31,
+    "shortForecast": "Mostly Clear",
+    "wind": "10 mph W",
+    "detailedForecast": "Mostly clear, with a low around 31. West wind around 10 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -134,34 +134,6 @@
       ],
       "isoDate": "2026-12-11",
       "startHour": 15
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 11",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 16
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 11",
-      "timeLabel": "4:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 16
     },
     {
       "title": "Club Kid",
@@ -1390,21 +1362,6 @@
       "startHour": 18
     },
     {
-      "title": "Princeton Housing Authority Meeting - Virtual",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 16, 2026",
-      "timeLabel": "06:15 PM - 11:59 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=8032",
-      "tags": [
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 18
-    },
-    {
       "title": "Library Award Information Session for Princeton Research Day (Undergraduate Edition)",
       "source": "Princeton University",
       "dateLabel": "Dec 16",
@@ -1442,20 +1399,6 @@
       "tags": [
         "culture",
         "rain"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 19
-    },
-    {
-      "title": "Zoning Board of Adjustment - Special Meeting - via Zoom",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 16, 2026",
-      "timeLabel": "07:30 PM - 11:59 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=8140",
-      "tags": [
-        "rain",
-        "practical"
       ],
       "isoDate": "2026-12-16",
       "startHour": 19
@@ -1775,7 +1718,7 @@
       "iso": "2026-12-11",
       "label": "Dec 11",
       "weekday": "Fri",
-      "count": 13
+      "count": 11
     },
     {
       "iso": "2026-12-12",
@@ -1805,7 +1748,7 @@
       "iso": "2026-12-16",
       "label": "Dec 16",
       "weekday": "Wed",
-      "count": 24
+      "count": 22
     },
     {
       "iso": "2026-12-17",
@@ -1821,7 +1764,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Scattered Rain Showers, 36F"
+      "detail": "Mostly Clear, 31F"
     },
     {
       "name": "Princeton University Events",
@@ -1839,13 +1782,13 @@
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
       "status": "ok",
-      "detail": "11 calendar items"
+      "detail": "9 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "38 showtimes"
+      "detail": "36 showtimes"
     }
   ]
 }
