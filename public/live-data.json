@@ -1,168 +1,15 @@
 {
-  "generatedAt": "2026-12-11T23:26:05.426Z",
+  "generatedAt": "2026-12-12T14:46:04.799Z",
   "weather": {
-    "temperature": 31,
-    "shortForecast": "Mostly Clear",
-    "wind": "10 mph W",
-    "detailedForecast": "Mostly clear, with a low around 31. West wind around 10 mph.",
+    "temperature": 47,
+    "shortForecast": "Sunny",
+    "wind": "0 to 5 mph W",
+    "detailedForecast": "Sunny. High near 47, with temperatures falling to around 41 in the afternoon. West wind 0 to 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Site: Exhibition by Carlos Agredano",
-      "source": "Princeton University",
-      "dateLabel": "Dec 11",
-      "timeLabel": "7:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-25",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 7
-    },
-    {
-      "title": "Fall 2026 Painting & Drawing Classes Show",
-      "source": "Princeton University",
-      "dateLabel": "Dec 11",
-      "timeLabel": "9:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/fall-2026-painting-drawing-classes-show-3",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 9
-    },
-    {
-      "title": "Arts at Work: Script to Screen",
-      "source": "Princeton University",
-      "dateLabel": "Dec 11",
-      "timeLabel": "9:30 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/arts-work-script-screen",
-      "tags": [
-        "new",
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 9
-    },
-    {
-      "title": "Job Seekers: Career Coach Panel Discussion",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 11",
-      "timeLabel": "10:00am - 12:00pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/17723215",
-      "tags": [
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 10
-    },
-    {
-      "title": "30 Minutes Towards Better Bibliographies and Footnotes! (online)",
-      "source": "Princeton University",
-      "dateLabel": "Dec 11",
-      "timeLabel": "12:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/30-minutes-towards-better-bibliographies-and-footnotes-online-7",
-      "tags": [
-        "rain"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 12
-    },
-    {
-      "title": "Fall 2026 End of Semester Showings in Dance",
-      "source": "Princeton University",
-      "dateLabel": "Dec 11",
-      "timeLabel": "1:20 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/fall-2026-end-semester-showings-dance-3",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 13
-    },
-    {
-      "title": "Boba and Matcha Study Break",
-      "source": "Princeton University",
-      "dateLabel": "Dec 11",
-      "timeLabel": "1:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/boba-and-matcha-study-break",
-      "tags": [],
-      "isoDate": "2026-12-11",
-      "startHour": 13
-    },
-    {
-      "title": "English Conversation (in person)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 11",
-      "timeLabel": "2:00pm - 3:30pm",
-      "location": "Princeton Public Library - Quiet Room",
-      "url": "https://princetonlibrary.libnet.info/event/17236688",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 14
-    },
-    {
-      "title": "Caroline Heffern Talk - Council on Foreign Relations",
-      "source": "Princeton University",
-      "dateLabel": "Dec 11",
-      "timeLabel": "3:45 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/caroline-heffern-talk-council-foreign-relations",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 15
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 11",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 19
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 11",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-11",
-      "startHour": 19
-    },
     {
       "title": "Site: Exhibition by Carlos Agredano",
       "source": "Princeton University",
@@ -732,20 +579,6 @@
       "startHour": 15
     },
     {
-      "title": "Catherine Project Weekly Book Discussion Series",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 14",
-      "timeLabel": "4:00pm - 5:30pm",
-      "location": "Partner Zoom",
-      "url": "https://princetonlibrary.libnet.info/event/17155826",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-14",
-      "startHour": 16
-    },
-    {
       "title": "Kids: eSTEAM Club: Animal Behavior",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 14",
@@ -756,6 +589,20 @@
         "new",
         "family",
         "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-14",
+      "startHour": 16
+    },
+    {
+      "title": "Catherine Project Weekly Book Discussion Series",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 14",
+      "timeLabel": "4:00pm - 5:30pm",
+      "location": "Partner Zoom",
+      "url": "https://princetonlibrary.libnet.info/event/17155826",
+      "tags": [
+        "family",
         "practical"
       ],
       "isoDate": "2026-12-14",
@@ -1247,20 +1094,6 @@
       "startHour": 15
     },
     {
-      "title": "Kids & Teens: Homework Help",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 16",
-      "timeLabel": "3:30pm - 6:00pm",
-      "location": "Princeton Public Library - CoLab Space",
-      "url": "https://princetonlibrary.libnet.info/event/17507802",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 15
-    },
-    {
       "title": "Kids: Little Artists: Watercolor Painting",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 16",
@@ -1271,6 +1104,20 @@
         "family",
         "culture",
         "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-16",
+      "startHour": 15
+    },
+    {
+      "title": "Kids & Teens: Homework Help",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 16",
+      "timeLabel": "3:30pm - 6:00pm",
+      "location": "Princeton Public Library - CoLab Space",
+      "url": "https://princetonlibrary.libnet.info/event/17507802",
+      "tags": [
+        "family",
         "practical"
       ],
       "isoDate": "2026-12-16",
@@ -1711,15 +1558,94 @@
       ],
       "isoDate": "2026-12-17",
       "startHour": 19
+    },
+    {
+      "title": "Site: Exhibition by Carlos Agredano",
+      "source": "Princeton University",
+      "dateLabel": "Dec 18",
+      "timeLabel": "7:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-32",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 7
+    },
+    {
+      "title": "Fall 2026 Painting & Drawing Classes Show",
+      "source": "Princeton University",
+      "dateLabel": "Dec 18",
+      "timeLabel": "9:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fall-2026-painting-drawing-classes-show-8",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 9
+    },
+    {
+      "title": "Tour of Firestone Library",
+      "source": "Princeton University",
+      "dateLabel": "Dec 18",
+      "timeLabel": "9:30 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/tour-firestone-library-1",
+      "tags": [
+        "new",
+        "rain"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 9
+    },
+    {
+      "title": "Job Seekers: Holiday Networking Social",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 18",
+      "timeLabel": "10:00am - 12:00pm",
+      "location": "Princeton Public Library - Community Room",
+      "url": "https://princetonlibrary.libnet.info/event/17723248",
+      "tags": [
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 10
+    },
+    {
+      "title": "English Conversation (in person)",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 18",
+      "timeLabel": "2:00pm - 3:30pm",
+      "location": "Princeton Public Library",
+      "url": "https://princetonlibrary.libnet.info/event/17236689",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 14
+    },
+    {
+      "title": "Black Christmas",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 18",
+      "timeLabel": "9:45 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=black-christmas",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 21
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-11",
-      "label": "Dec 11",
-      "weekday": "Fri",
-      "count": 11
-    },
     {
       "iso": "2026-12-12",
       "label": "Dec 12",
@@ -1755,6 +1681,12 @@
       "label": "Dec 17",
       "weekday": "Thu",
       "count": 21
+    },
+    {
+      "iso": "2026-12-18",
+      "label": "Dec 18",
+      "weekday": "Fri",
+      "count": 6
     }
   ],
   "windowDays": 7,
@@ -1764,7 +1696,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Clear, 31F"
+      "detail": "Sunny, 47F"
     },
     {
       "name": "Princeton University Events",
@@ -1776,7 +1708,7 @@
       "name": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/events",
       "status": "ok",
-      "detail": "45 events"
+      "detail": "50 events"
     },
     {
       "name": "Municipality of Princeton",
@@ -1788,7 +1720,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "36 showtimes"
+      "detail": "34 showtimes"
     }
   ]
 }
