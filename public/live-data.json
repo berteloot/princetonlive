@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T05:57:05.795Z",
+  "generatedAt": "2026-12-13T21:30:32.044Z",
   "weather": {
-    "temperature": 29,
-    "shortForecast": "Mostly Cloudy",
-    "wind": "0 mph ",
-    "detailedForecast": "Mostly cloudy, with a low around 29. South wind around 0 mph.",
+    "temperature": 56,
+    "shortForecast": "Partly Sunny",
+    "wind": "0 to 5 mph S",
+    "detailedForecast": "Partly sunny, with a high near 56. South wind 0 to 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -51,34 +51,6 @@
       "startHour": 11
     },
     {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 13",
-      "timeLabel": "12:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 12
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 13",
-      "timeLabel": "12:05 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 12
-    },
-    {
       "title": "A Yuletide Feast for Organ & Brass",
       "source": "Princeton University",
       "dateLabel": "Dec 13",
@@ -87,34 +59,6 @@
       "url": "https://www.princeton.edu/events/2026/yuletide-feast-organ-brass",
       "tags": [
         "culture"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 14
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 13",
-      "timeLabel": "2:45 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 14
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 13",
-      "timeLabel": "2:50 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
       ],
       "isoDate": "2026-12-13",
       "startHour": 14
@@ -1516,7 +1460,7 @@
       "iso": "2026-12-13",
       "label": "Dec 13",
       "weekday": "Sun",
-      "count": 13
+      "count": 9
     },
     {
       "iso": "2026-12-14",
@@ -1562,7 +1506,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Cloudy, 29F"
+      "detail": "Partly Sunny, 56F"
     },
     {
       "name": "Princeton University Events",
@@ -1586,7 +1530,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "27 showtimes"
+      "detail": "23 showtimes"
     }
   ]
 }
