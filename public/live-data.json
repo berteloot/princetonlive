@@ -1,138 +1,15 @@
 {
-  "generatedAt": "2026-12-13T21:30:32.044Z",
+  "generatedAt": "2026-12-14T13:59:56.386Z",
   "weather": {
-    "temperature": 56,
-    "shortForecast": "Partly Sunny",
-    "wind": "0 to 5 mph S",
-    "detailedForecast": "Partly sunny, with a high near 56. South wind 0 to 5 mph.",
+    "temperature": 64,
+    "shortForecast": "Heavy Rain",
+    "wind": "5 to 15 mph SE",
+    "detailedForecast": "Rain. Cloudy, with a high near 64. Southeast wind 5 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Adult Winter Reading Program",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 13",
-      "timeLabel": "All day",
-      "location": "Princeton Public Library",
-      "url": "https://princetonlibrary.libnet.info/event/17635411",
-      "tags": [
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 0
-    },
-    {
-      "title": "Site: Exhibition by Carlos Agredano",
-      "source": "Princeton University",
-      "dateLabel": "Dec 13",
-      "timeLabel": "9:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-27",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 9
-    },
-    {
-      "title": "Worship Service in the University Chapel",
-      "source": "Princeton University",
-      "dateLabel": "Dec 13",
-      "timeLabel": "11:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/worship-service-university-chapel-14",
-      "tags": [],
-      "isoDate": "2026-12-13",
-      "startHour": 11
-    },
-    {
-      "title": "A Yuletide Feast for Organ & Brass",
-      "source": "Princeton University",
-      "dateLabel": "Dec 13",
-      "timeLabel": "2:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/yuletide-feast-organ-brass",
-      "tags": [
-        "culture"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 14
-    },
-    {
-      "title": "Sinfonia Concert",
-      "source": "Princeton University",
-      "dateLabel": "Dec 13",
-      "timeLabel": "3:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/sinfonia-concert-0",
-      "tags": [
-        "new",
-        "family",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 15
-    },
-    {
-      "title": "Kids: Paws to Read",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 13",
-      "timeLabel": "3:00pm - 4:00pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/17648531",
-      "tags": [
-        "family",
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 15
-    },
-    {
-      "title": "Princeton Salsa Club Salsa Social",
-      "source": "Princeton University",
-      "dateLabel": "Dec 13",
-      "timeLabel": "4:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/princeton-salsa-club-salsa-social",
-      "tags": [],
-      "isoDate": "2026-12-13",
-      "startHour": 16
-    },
-    {
-      "title": "MPP 214: Projects in Vocal Performance Music (Lieder)",
-      "source": "Princeton University",
-      "dateLabel": "Dec 13",
-      "timeLabel": "6:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/mpp-214-projects-vocal-performance-music-lieder",
-      "tags": [
-        "new",
-        "culture"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 18
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 13",
-      "timeLabel": "8:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-13",
-      "startHour": 20
-    },
     {
       "title": "Site: Exhibition by Carlos Agredano",
       "source": "Princeton University",
@@ -820,20 +697,6 @@
       "startHour": 16
     },
     {
-      "title": "Board of Trustees Meeting",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 16",
-      "timeLabel": "6:00pm - 7:30pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/15121286",
-      "tags": [
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 18
-    },
-    {
       "title": "Learn English at the Library (High Beginner)",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 16",
@@ -843,6 +706,20 @@
       "tags": [
         "new",
         "culture",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-16",
+      "startHour": 18
+    },
+    {
+      "title": "Board of Trustees Meeting",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 16",
+      "timeLabel": "6:00pm - 7:30pm",
+      "location": "Princeton Public Library - Community Room",
+      "url": "https://princetonlibrary.libnet.info/event/15121286",
+      "tags": [
         "rain",
         "practical"
       ],
@@ -901,6 +778,20 @@
       "tags": [
         "culture",
         "rain"
+      ],
+      "isoDate": "2026-12-16",
+      "startHour": 19
+    },
+    {
+      "title": "Zoning Board of Adjustment - Special Meeting - via Zoom",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 16, 2026",
+      "timeLabel": "07:30 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=8140",
+      "tags": [
+        "rain",
+        "practical"
       ],
       "isoDate": "2026-12-16",
       "startHour": 19
@@ -1129,12 +1020,12 @@
       "startHour": 17
     },
     {
-      "title": "MUTTS Sunday Funnies: An Evening with Patrick McDonnell",
+      "title": "U.S. Citizenship Test Prep Course",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 17",
-      "timeLabel": "6:00pm - 7:00pm",
-      "location": "Off-Site - Labyrinth Books",
-      "url": "https://princetonlibrary.libnet.info/event/17966371",
+      "timeLabel": "6:00pm - 8:00pm",
+      "location": "Zoom - Zoom",
+      "url": "https://princetonlibrary.libnet.info/event/17235601",
       "tags": [
         "new",
         "culture",
@@ -1144,12 +1035,12 @@
       "startHour": 18
     },
     {
-      "title": "U.S. Citizenship Test Prep Course",
+      "title": "MUTTS Sunday Funnies: An Evening with Patrick McDonnell",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 17",
-      "timeLabel": "6:00pm - 8:00pm",
-      "location": "Zoom - Zoom",
-      "url": "https://princetonlibrary.libnet.info/event/17235601",
+      "timeLabel": "6:00pm - 7:00pm",
+      "location": "Off-Site - Labyrinth Books",
+      "url": "https://princetonlibrary.libnet.info/event/17966371",
       "tags": [
         "new",
         "culture",
@@ -1453,15 +1344,105 @@
       ],
       "isoDate": "2026-12-19",
       "startHour": 20
+    },
+    {
+      "title": "Adult Winter Reading Program",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 20",
+      "timeLabel": "All day",
+      "location": "Princeton Public Library",
+      "url": "https://princetonlibrary.libnet.info/event/17635412",
+      "tags": [
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 0
+    },
+    {
+      "title": "Food Insecurity Task Force: Princeton Mutual Aid Network Senior Food Deliveries",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 20, 2026",
+      "timeLabel": "10:00 AM - 11:30 AM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=3954",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 10
+    },
+    {
+      "title": "Worship Service in the University Chapel",
+      "source": "Princeton University",
+      "dateLabel": "Dec 20",
+      "timeLabel": "11:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/worship-service-university-chapel-15",
+      "tags": [],
+      "isoDate": "2026-12-20",
+      "startHour": 11
+    },
+    {
+      "title": "Members Creativity Labs Workshop: Black-Out Poems",
+      "source": "Princeton University",
+      "dateLabel": "Dec 20",
+      "timeLabel": "1:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/members-creativity-labs-workshop-black-out-poems",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 13
+    },
+    {
+      "title": "White Christmas: Sing-A-Long",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 20",
+      "timeLabel": "1:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=white-christmas-sing-a-long",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 13
+    },
+    {
+      "title": "Kids: Persian Storytime",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 20",
+      "timeLabel": "1:30pm - 2:00pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17334535",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 13
+    },
+    {
+      "title": "Film: \"It's a Wonderful Life\"",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 20",
+      "timeLabel": "2:00pm - 4:15pm",
+      "location": "Princeton Public Library - Community Room",
+      "url": "https://princetonlibrary.libnet.info/event/17975837",
+      "tags": [
+        "family",
+        "culture",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 14
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-13",
-      "label": "Dec 13",
-      "weekday": "Sun",
-      "count": 9
-    },
     {
       "iso": "2026-12-14",
       "label": "Dec 14",
@@ -1478,7 +1459,7 @@
       "iso": "2026-12-16",
       "label": "Dec 16",
       "weekday": "Wed",
-      "count": 22
+      "count": 23
     },
     {
       "iso": "2026-12-17",
@@ -1497,6 +1478,12 @@
       "label": "Dec 19",
       "weekday": "Sat",
       "count": 11
+    },
+    {
+      "iso": "2026-12-20",
+      "label": "Dec 20",
+      "weekday": "Sun",
+      "count": 7
     }
   ],
   "windowDays": 7,
@@ -1506,7 +1493,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Partly Sunny, 56F"
+      "detail": "Heavy Rain, 64F"
     },
     {
       "name": "Princeton University Events",
@@ -1518,13 +1505,13 @@
       "name": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/events",
       "status": "ok",
-      "detail": "49 events"
+      "detail": "54 events"
     },
     {
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
       "status": "ok",
-      "detail": "9 calendar items"
+      "detail": "11 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
