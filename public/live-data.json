@@ -1,264 +1,15 @@
 {
-  "generatedAt": "2026-12-15T11:59:38.412Z",
+  "generatedAt": "2026-12-16T05:56:00.152Z",
   "weather": {
-    "temperature": 65,
-    "shortForecast": "Light Rain",
-    "wind": "5 mph SW",
-    "detailedForecast": "Patchy fog before 7am, then patchy fog and a slight chance of rain between 7am and 8am, then rain and patchy fog and a slight chance of thunderstorms. Cloudy, with a high near 65. Southwest wind around 5 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
+    "temperature": 39,
+    "shortForecast": "Light Rain Likely",
+    "wind": "5 to 10 mph NW",
+    "detailedForecast": "Rain likely. Cloudy, with a low around 39. Northwest wind 5 to 10 mph. Chance of precipitation is 60%. New rainfall amounts between a half and three quarters of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Site: Exhibition by Carlos Agredano",
-      "source": "Princeton University",
-      "dateLabel": "Dec 15",
-      "timeLabel": "7:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-29",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 7
-    },
-    {
-      "title": "Fall 2026 Painting & Drawing Classes Show",
-      "source": "Princeton University",
-      "dateLabel": "Dec 15",
-      "timeLabel": "9:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/fall-2026-painting-drawing-classes-show-5",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 9
-    },
-    {
-      "title": "English Conversation (in person)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 15",
-      "timeLabel": "10:00am - 11:30am",
-      "location": "Princeton Public Library - Quiet Room",
-      "url": "https://princetonlibrary.libnet.info/event/17297225",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 10
-    },
-    {
-      "title": "Kids: Playtime Fun: At the Market",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 15",
-      "timeLabel": "10:30am - 12:00pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/17367802",
-      "tags": [
-        "new",
-        "family",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 10
-    },
-    {
-      "title": "Neurodivergence in the Workplace - Campus Life Development Committee - Diversity and Inclusion Subcommittee",
-      "source": "Princeton University",
-      "dateLabel": "Dec 15",
-      "timeLabel": "11:30 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/neurodivergence-workplace-campus-life-development-committee-diversity-and-inclusion",
-      "tags": [],
-      "isoDate": "2026-12-15",
-      "startHour": 11
-    },
-    {
-      "title": "Kids: Tinker Tuesday, Lego",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 15",
-      "timeLabel": "3:30pm - 4:30pm",
-      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
-      "url": "https://princetonlibrary.libnet.info/event/17212652",
-      "tags": [
-        "family",
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 15
-    },
-    {
-      "title": "Kids & Teens: Homework Help",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 15",
-      "timeLabel": "3:30pm - 6:00pm",
-      "location": "Princeton Public Library - CoLab Space",
-      "url": "https://princetonlibrary.libnet.info/event/17480008",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 15
-    },
-    {
-      "title": "Mercer County Community ID",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 15",
-      "timeLabel": "4:00pm - 6:30pm",
-      "location": "Princeton Public Library - Conference Room",
-      "url": "https://princetonlibrary.libnet.info/event/17587226",
-      "tags": [
-        "family"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 16
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 15",
-      "timeLabel": "4:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 16
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 15",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 16
-    },
-    {
-      "title": "Quantum Driven NJ: Pasqal (Quantum Hardware and Software)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 15",
-      "timeLabel": "6:00pm - 8:00pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/17966381",
-      "tags": [
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 18
-    },
-    {
-      "title": "LDSSA Institute Class",
-      "source": "Princeton University",
-      "dateLabel": "Dec 15",
-      "timeLabel": "7:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/ldssa-institute-class-12",
-      "tags": [
-        "new",
-        "rain"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 19
-    },
-    {
-      "title": "Princeton Salsa Club Classes",
-      "source": "Princeton University",
-      "dateLabel": "Dec 15",
-      "timeLabel": "7:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/princeton-salsa-club-classes-3",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 19
-    },
-    {
-      "title": "Workshop: Writers Room Online",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 15",
-      "timeLabel": "7:00pm - 8:35pm",
-      "location": "Virtual - Zoom Webinar",
-      "url": "https://princetonlibrary.libnet.info/event/15430618",
-      "tags": [
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 19
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 15",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 19
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 15",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 19
-    },
-    {
-      "title": "Longleash",
-      "source": "Princeton University",
-      "dateLabel": "Dec 15",
-      "timeLabel": "8:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/longleash",
-      "tags": [
-        "new"
-      ],
-      "isoDate": "2026-12-15",
-      "startHour": 20
-    },
-    {
-      "title": "Princeton Christian Fellowship Bible studies",
-      "source": "Princeton University",
-      "dateLabel": "Dec 15",
-      "timeLabel": "8:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/princeton-christian-fellowship-bible-studies-21",
-      "tags": [],
-      "isoDate": "2026-12-15",
-      "startHour": 20
-    },
     {
       "title": "Fall Term Final Assessments",
       "source": "Princeton University",
@@ -399,20 +150,6 @@
       "startHour": 15
     },
     {
-      "title": "Kids & Teens: Homework Help",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 16",
-      "timeLabel": "3:30pm - 6:00pm",
-      "location": "Princeton Public Library - CoLab Space",
-      "url": "https://princetonlibrary.libnet.info/event/17507802",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 15
-    },
-    {
       "title": "Kids: Little Artists: Watercolor Painting",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 16",
@@ -423,6 +160,20 @@
         "family",
         "culture",
         "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-16",
+      "startHour": 15
+    },
+    {
+      "title": "Kids & Teens: Homework Help",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 16",
+      "timeLabel": "3:30pm - 6:00pm",
+      "location": "Princeton Public Library - CoLab Space",
+      "url": "https://princetonlibrary.libnet.info/event/17507802",
+      "tags": [
+        "family",
         "practical"
       ],
       "isoDate": "2026-12-16",
@@ -470,20 +221,6 @@
       "startHour": 16
     },
     {
-      "title": "Board of Trustees Meeting",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 16",
-      "timeLabel": "6:00pm - 7:30pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/15121286",
-      "tags": [
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 18
-    },
-    {
       "title": "Learn English at the Library (High Beginner)",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 16",
@@ -493,6 +230,20 @@
       "tags": [
         "new",
         "culture",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-16",
+      "startHour": 18
+    },
+    {
+      "title": "Board of Trustees Meeting",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 16",
+      "timeLabel": "6:00pm - 7:30pm",
+      "location": "Princeton Public Library - Community Room",
+      "url": "https://princetonlibrary.libnet.info/event/15121286",
+      "tags": [
         "rain",
         "practical"
       ],
@@ -793,21 +544,6 @@
       "startHour": 17
     },
     {
-      "title": "MUTTS Sunday Funnies: An Evening with Patrick McDonnell",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 17",
-      "timeLabel": "6:00pm - 7:00pm",
-      "location": "Off-Site - Labyrinth Books",
-      "url": "https://princetonlibrary.libnet.info/event/17966371",
-      "tags": [
-        "new",
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-17",
-      "startHour": 18
-    },
-    {
       "title": "U.S. Citizenship Test Prep Course",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 17",
@@ -823,14 +559,15 @@
       "startHour": 18
     },
     {
-      "title": "CARES Meeting (Virtual)",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 17, 2026",
-      "timeLabel": "06:00 PM - 08:00 PM",
-      "location": "Princeton, NJ",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=8019",
+      "title": "MUTTS Sunday Funnies: An Evening with Patrick McDonnell",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 17",
+      "timeLabel": "6:00pm - 7:00pm",
+      "location": "Off-Site - Labyrinth Books",
+      "url": "https://princetonlibrary.libnet.info/event/17966371",
       "tags": [
-        "rain",
+        "new",
+        "culture",
         "practical"
       ],
       "isoDate": "2026-12-17",
@@ -950,6 +687,62 @@
       "startHour": 14
     },
     {
+      "title": "Paper Tiger",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 18",
+      "timeLabel": "4:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 16
+    },
+    {
+      "title": "Once Upon a Time in Harlem",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 18",
+      "timeLabel": "4:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 16
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 18",
+      "timeLabel": "7:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 19
+    },
+    {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 18",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-18",
+      "startHour": 19
+    },
+    {
       "title": "Black Christmas",
       "source": "Garden Theatre",
       "dateLabel": "Dec 18",
@@ -1051,6 +844,34 @@
       "startHour": 13
     },
     {
+      "title": "Paper Tiger",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 19",
+      "timeLabel": "1:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-19",
+      "startHour": 13
+    },
+    {
+      "title": "Once Upon a Time in Harlem",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 19",
+      "timeLabel": "1:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-19",
+      "startHour": 13
+    },
+    {
       "title": "Kids: Chemistry Saturdays - Session 1",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 19",
@@ -1092,6 +913,34 @@
       "startHour": 16
     },
     {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 19",
+      "timeLabel": "4:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-19",
+      "startHour": 16
+    },
+    {
+      "title": "Once Upon a Time in Harlem",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 19",
+      "timeLabel": "4:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-19",
+      "startHour": 16
+    },
+    {
       "title": "Magic: The Gathering Club Meeting",
       "source": "Princeton University",
       "dateLabel": "Dec 19",
@@ -1100,6 +949,34 @@
       "url": "https://www.princeton.edu/events/2026/magic-gathering-club-meeting-14",
       "tags": [
         "new",
+        "rain"
+      ],
+      "isoDate": "2026-12-19",
+      "startHour": 19
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 19",
+      "timeLabel": "7:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-19",
+      "startHour": 19
+    },
+    {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 19",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
         "rain"
       ],
       "isoDate": "2026-12-19",
@@ -1185,6 +1062,20 @@
       "startHour": 13
     },
     {
+      "title": "Once Upon a Time in Harlem",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 20",
+      "timeLabel": "1:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 13
+    },
+    {
       "title": "Kids: Persian Storytime",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 20",
@@ -1213,6 +1104,62 @@
       ],
       "isoDate": "2026-12-20",
       "startHour": 14
+    },
+    {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 20",
+      "timeLabel": "4:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 16
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 20",
+      "timeLabel": "4:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 16
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 20",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 19
+    },
+    {
+      "title": "Paper Tiger",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 20",
+      "timeLabel": "7:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-20",
+      "startHour": 19
     },
     {
       "title": "Fall 2026 Painting & Drawing Classes Show",
@@ -1332,6 +1279,34 @@
       "startHour": 16
     },
     {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 21",
+      "timeLabel": "4:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-21",
+      "startHour": 16
+    },
+    {
+      "title": "Paper Tiger",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 21",
+      "timeLabel": "4:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-21",
+      "startHour": 16
+    },
+    {
       "title": "Catherine Project Book Discussion Series",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 21",
@@ -1344,15 +1319,219 @@
       ],
       "isoDate": "2026-12-21",
       "startHour": 18
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 21",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-21",
+      "startHour": 19
+    },
+    {
+      "title": "Once Upon a Time in Harlem",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 21",
+      "timeLabel": "7:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-21",
+      "startHour": 19
+    },
+    {
+      "title": "Fall 2026 Painting & Drawing Classes Show",
+      "source": "Princeton University",
+      "dateLabel": "Dec 22",
+      "timeLabel": "9:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fall-2026-painting-drawing-classes-show-10",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 9
+    },
+    {
+      "title": "Fall 2026 Media Arts Classes Show",
+      "source": "Princeton University",
+      "dateLabel": "Dec 22",
+      "timeLabel": "9:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fall-2026-media-arts-classes-show-0",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 9
+    },
+    {
+      "title": "Kids: Playtime Fun: Music & Movement",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 22",
+      "timeLabel": "10:30am - 12:00pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/14760896",
+      "tags": [
+        "new",
+        "family",
+        "culture",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 10
+    },
+    {
+      "title": "Kids: Tinker Tuesday, Rigamajig",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 22",
+      "timeLabel": "3:30pm - 4:30pm",
+      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
+      "url": "https://princetonlibrary.libnet.info/event/17212641",
+      "tags": [
+        "new",
+        "family",
+        "culture",
+        "practical"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 15
+    },
+    {
+      "title": "Council Virtual Closed Session",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 22, 2026",
+      "timeLabel": "03:30 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7955",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 15
+    },
+    {
+      "title": "Paper Tiger",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 22",
+      "timeLabel": "4:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 16
+    },
+    {
+      "title": "Once Upon a Time in Harlem",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 22",
+      "timeLabel": "4:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 16
+    },
+    {
+      "title": "Historic Preservation Commission Meeting VIRTUAL",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 22, 2026",
+      "timeLabel": "05:00 PM - 11:59 PM",
+      "location": "Princeton, NJ",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7792",
+      "tags": [
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 17
+    },
+    {
+      "title": "Men's Basketball vs Temple",
+      "source": "Princeton University",
+      "dateLabel": "Dec 22",
+      "timeLabel": "7:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/mens-basketball-vs-temple",
+      "tags": [],
+      "isoDate": "2026-12-22",
+      "startHour": 19
+    },
+    {
+      "title": "LDSSA Institute Class",
+      "source": "Princeton University",
+      "dateLabel": "Dec 22",
+      "timeLabel": "7:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/ldssa-institute-class-13",
+      "tags": [
+        "new",
+        "rain"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 19
+    },
+    {
+      "title": "Weekly Salsa Practice",
+      "source": "Princeton University",
+      "dateLabel": "Dec 22",
+      "timeLabel": "7:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/weekly-salsa-practice",
+      "tags": [],
+      "isoDate": "2026-12-22",
+      "startHour": 19
+    },
+    {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 22",
+      "timeLabel": "7:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 19
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 22",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-22",
+      "startHour": 19
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-15",
-      "label": "Dec 15",
-      "weekday": "Tue",
-      "count": 18
-    },
     {
       "iso": "2026-12-16",
       "label": "Dec 16",
@@ -1363,31 +1542,37 @@
       "iso": "2026-12-17",
       "label": "Dec 17",
       "weekday": "Thu",
-      "count": 21
+      "count": 20
     },
     {
       "iso": "2026-12-18",
       "label": "Dec 18",
       "weekday": "Fri",
-      "count": 6
+      "count": 10
     },
     {
       "iso": "2026-12-19",
       "label": "Dec 19",
       "weekday": "Sat",
-      "count": 11
+      "count": 17
     },
     {
       "iso": "2026-12-20",
       "label": "Dec 20",
       "weekday": "Sun",
-      "count": 7
+      "count": 12
     },
     {
       "iso": "2026-12-21",
       "label": "Dec 21",
       "weekday": "Mon",
-      "count": 9
+      "count": 13
+    },
+    {
+      "iso": "2026-12-22",
+      "label": "Dec 22",
+      "weekday": "Tue",
+      "count": 13
     }
   ],
   "windowDays": 7,
@@ -1397,7 +1582,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Light Rain, 65F"
+      "detail": "Light Rain Likely, 39F"
     },
     {
       "name": "Princeton University Events",
@@ -1409,19 +1594,19 @@
       "name": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/events",
       "status": "ok",
-      "detail": "48 events"
+      "detail": "46 events"
     },
     {
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
       "status": "ok",
-      "detail": "10 calendar items"
+      "detail": "11 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "21 showtimes"
+      "detail": "52 showtimes"
     }
   ]
 }
