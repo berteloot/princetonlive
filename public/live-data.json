@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T12:59:33.607Z",
+  "generatedAt": "2026-12-17T19:44:22.381Z",
   "weather": {
     "temperature": 43,
     "shortForecast": "Sunny",
-    "wind": "5 mph SW",
-    "detailedForecast": "Sunny, with a high near 43. Southwest wind around 5 mph.",
+    "wind": "5 mph S",
+    "detailedForecast": "Sunny, with a high near 43. South wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -1465,7 +1465,7 @@
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
       "status": "ok",
-      "detail": "9 calendar items"
+      "detail": "8 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
