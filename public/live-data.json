@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T17:12:33.011Z",
+  "generatedAt": "2026-12-17T00:03:02.106Z",
   "weather": {
-    "temperature": 45,
-    "shortForecast": "Chance Rain And Snow Showers",
-    "wind": "15 to 20 mph W",
-    "detailedForecast": "A chance of rain and snow showers before 2pm. Partly sunny. High near 45, with temperatures falling to around 39 in the afternoon. West wind 15 to 20 mph, with gusts as high as 40 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+    "temperature": 27,
+    "shortForecast": "Mostly Clear",
+    "wind": "5 to 15 mph W",
+    "detailedForecast": "Mostly clear, with a low around 27. West wind 5 to 15 mph, with gusts as high as 30 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -66,19 +66,6 @@
       "startHour": 10
     },
     {
-      "title": "Leighton Listens",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 16, 2026",
-      "timeLabel": "11:00 AM - 12:30 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=8150",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 11
-    },
-    {
       "title": "Kids: Baby Storytime",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 16",
@@ -105,34 +92,6 @@
       ],
       "isoDate": "2026-12-16",
       "startHour": 12
-    },
-    {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 16",
-      "timeLabel": "1:00 PM (OC)",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 13
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 16",
-      "timeLabel": "1:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 13
     },
     {
       "title": "Film: \"The Sheep Detectives\"",
@@ -193,34 +152,6 @@
       "startHour": 16
     },
     {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 16",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 16
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 16",
-      "timeLabel": "4:15 PM (OC)",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 16
-    },
-    {
       "title": "Learn English at the Library (High Beginner)",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 16",
@@ -271,20 +202,6 @@
       "timeLabel": "7:00 PM",
       "location": "Princeton campus",
       "url": "https://www.princeton.edu/events/2026/library-award-information-session-princeton-research-day-undergraduate-edition",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-16",
-      "startHour": 19
-    },
-    {
-      "title": "The Thin Man",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 16",
-      "timeLabel": "7:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=thin-man",
       "tags": [
         "culture",
         "rain"
@@ -1536,7 +1453,7 @@
       "iso": "2026-12-16",
       "label": "Dec 16",
       "weekday": "Wed",
-      "count": 23
+      "count": 17
     },
     {
       "iso": "2026-12-17",
@@ -1582,7 +1499,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Chance Rain And Snow Showers, 45F"
+      "detail": "Mostly Clear, 27F"
     },
     {
       "name": "Princeton University Events",
@@ -1600,13 +1517,13 @@
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
       "status": "ok",
-      "detail": "11 calendar items"
+      "detail": "10 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "52 showtimes"
+      "detail": "47 showtimes"
     }
   ]
 }
