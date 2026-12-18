@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T19:44:22.381Z",
+  "generatedAt": "2026-12-18T00:32:28.555Z",
   "weather": {
-    "temperature": 43,
-    "shortForecast": "Sunny",
-    "wind": "5 mph S",
-    "detailedForecast": "Sunny, with a high near 43. South wind around 5 mph.",
+    "temperature": 25,
+    "shortForecast": "Partly Cloudy",
+    "wind": "0 to 5 mph SW",
+    "detailedForecast": "Partly cloudy, with a low around 25. Southwest wind 0 to 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -165,34 +165,6 @@
       "startHour": 15
     },
     {
-      "title": "I Play Rocky",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 17",
-      "timeLabel": "4:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=i-play-rocky",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-17",
-      "startHour": 16
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 17",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-17",
-      "startHour": 16
-    },
-    {
       "title": "Teens: Craft, Chat and Chill",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 17",
@@ -262,34 +234,6 @@
       "tags": [
         "rain",
         "practical"
-      ],
-      "isoDate": "2026-12-17",
-      "startHour": 19
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 17",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-17",
-      "startHour": 19
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 17",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
       ],
       "isoDate": "2026-12-17",
       "startHour": 19
@@ -1401,7 +1345,7 @@
       "iso": "2026-12-17",
       "label": "Dec 17",
       "weekday": "Thu",
-      "count": 20
+      "count": 16
     },
     {
       "iso": "2026-12-18",
@@ -1447,7 +1391,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Sunny, 43F"
+      "detail": "Partly Cloudy, 25F"
     },
     {
       "name": "Princeton University Events",
@@ -1471,7 +1415,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "49 showtimes"
+      "detail": "45 showtimes"
     }
   ]
 }
