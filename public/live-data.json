@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T09:32:54.307Z",
+  "generatedAt": "2026-12-18T17:42:36.850Z",
   "weather": {
-    "temperature": 25,
-    "shortForecast": "Mostly Clear",
-    "wind": "0 mph ",
-    "detailedForecast": "Mostly clear, with a low around 25. West wind around 0 mph.",
+    "temperature": 48,
+    "shortForecast": "Mostly Cloudy",
+    "wind": "5 to 15 mph W",
+    "detailedForecast": "Mostly cloudy, with a high near 48. West wind 5 to 15 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -791,7 +791,7 @@
       "startHour": 10
     },
     {
-      "title": "Kids: Tinker Tuesday, Rigamajig",
+      "title": "Kids: Tinker Tuesday, Build with Rigamajigs",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 22",
       "timeLabel": "3:30pm - 4:30pm",
@@ -1242,7 +1242,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Clear, 25F"
+      "detail": "Mostly Cloudy, 48F"
     },
     {
       "name": "Princeton University Events",
