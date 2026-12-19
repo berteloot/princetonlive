@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T17:01:49.142Z",
+  "generatedAt": "2026-12-19T21:15:34.211Z",
   "weather": {
     "temperature": 40,
     "shortForecast": "Partly Sunny",
-    "wind": "5 mph NW",
-    "detailedForecast": "Partly sunny, with a high near 40. Northwest wind around 5 mph.",
+    "wind": "0 to 5 mph NW",
+    "detailedForecast": "Partly sunny. High near 40, with temperatures falling to around 33 in the afternoon. Northwest wind 0 to 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -84,34 +84,6 @@
       "startHour": 13
     },
     {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 19",
-      "timeLabel": "1:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 13
-    },
-    {
-      "title": "Once Upon a Time in Harlem",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 19",
-      "timeLabel": "1:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 13
-    },
-    {
       "title": "Kids: Chemistry Saturdays - Session 1",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 19",
@@ -149,34 +121,6 @@
       "location": "Princeton campus",
       "url": "https://www.princeton.edu/events/2026/tango-practica-26",
       "tags": [],
-      "isoDate": "2026-12-19",
-      "startHour": 16
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 19",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 16
-    },
-    {
-      "title": "Once Upon a Time in Harlem",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 19",
-      "timeLabel": "4:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
-      "tags": [
-        "culture",
-        "rain"
-      ],
       "isoDate": "2026-12-19",
       "startHour": 16
     },
@@ -1106,7 +1050,7 @@
       "iso": "2026-12-19",
       "label": "Dec 19",
       "weekday": "Sat",
-      "count": 16
+      "count": 12
     },
     {
       "iso": "2026-12-20",
@@ -1176,7 +1120,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "38 showtimes"
+      "detail": "34 showtimes"
     }
   ]
 }
