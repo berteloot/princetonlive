@@ -1,128 +1,15 @@
 {
-  "generatedAt": "2026-12-18T21:57:35.989Z",
+  "generatedAt": "2026-12-19T05:08:24.492Z",
   "weather": {
-    "temperature": 48,
+    "temperature": 27,
     "shortForecast": "Mostly Cloudy",
-    "wind": "10 to 15 mph W",
-    "detailedForecast": "Mostly cloudy, with a high near 48. West wind 10 to 15 mph.",
+    "wind": "5 mph NW",
+    "detailedForecast": "Mostly cloudy, with a low around 27. Northwest wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Site: Exhibition by Carlos Agredano",
-      "source": "Princeton University",
-      "dateLabel": "Dec 18",
-      "timeLabel": "7:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-32",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-18",
-      "startHour": 7
-    },
-    {
-      "title": "Fall 2026 Painting & Drawing Classes Show",
-      "source": "Princeton University",
-      "dateLabel": "Dec 18",
-      "timeLabel": "9:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/fall-2026-painting-drawing-classes-show-8",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-18",
-      "startHour": 9
-    },
-    {
-      "title": "Tour of Firestone Library",
-      "source": "Princeton University",
-      "dateLabel": "Dec 18",
-      "timeLabel": "9:30 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/tour-firestone-library-1",
-      "tags": [
-        "new",
-        "rain"
-      ],
-      "isoDate": "2026-12-18",
-      "startHour": 9
-    },
-    {
-      "title": "Job Seekers: Holiday Networking Social",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 18",
-      "timeLabel": "10:00am - 12:00pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/17723248",
-      "tags": [
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-18",
-      "startHour": 10
-    },
-    {
-      "title": "English Conversation (in person)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 18",
-      "timeLabel": "2:00pm - 3:30pm",
-      "location": "Princeton Public Library",
-      "url": "https://princetonlibrary.libnet.info/event/17236689",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-18",
-      "startHour": 14
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 18",
-      "timeLabel": "7:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-18",
-      "startHour": 19
-    },
-    {
-      "title": "Fjord",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 18",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=fjord",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-18",
-      "startHour": 19
-    },
-    {
-      "title": "Black Christmas",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 18",
-      "timeLabel": "9:45 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=black-christmas",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-18",
-      "startHour": 21
-    },
     {
       "title": "Kids: Take & Make",
       "source": "Princeton Public Library",
@@ -1161,15 +1048,74 @@
       ],
       "isoDate": "2026-12-24",
       "startHour": 19
+    },
+    {
+      "title": "Christmas - Municipal Offices Closed",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 25, 2026",
+      "timeLabel": "12:00 AM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=6394",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-25",
+      "startHour": 0
+    },
+    {
+      "title": "Christmas Day Worship Service",
+      "source": "Princeton University",
+      "dateLabel": "Dec 25",
+      "timeLabel": "11:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/christmas-day-worship-service",
+      "tags": [
+        "culture"
+      ],
+      "isoDate": "2026-12-25",
+      "startHour": 11
+    },
+    {
+      "title": "MLP Jummah Friday Prayer",
+      "source": "Princeton University",
+      "dateLabel": "Dec 25",
+      "timeLabel": "12:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/mlp-jummah-friday-prayer",
+      "tags": [],
+      "isoDate": "2026-12-25",
+      "startHour": 12
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 25",
+      "timeLabel": "4:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-25",
+      "startHour": 16
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 25",
+      "timeLabel": "7:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-25",
+      "startHour": 19
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-18",
-      "label": "Dec 18",
-      "weekday": "Fri",
-      "count": 8
-    },
     {
       "iso": "2026-12-19",
       "label": "Dec 19",
@@ -1205,6 +1151,12 @@
       "label": "Dec 24",
       "weekday": "Thu",
       "count": 6
+    },
+    {
+      "iso": "2026-12-25",
+      "label": "Dec 25",
+      "weekday": "Fri",
+      "count": 5
     }
   ],
   "windowDays": 7,
@@ -1214,7 +1166,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Cloudy, 48F"
+      "detail": "Mostly Cloudy, 27F"
     },
     {
       "name": "Princeton University Events",
@@ -1238,7 +1190,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "43 showtimes"
+      "detail": "40 showtimes"
     }
   ]
 }
