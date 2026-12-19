@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T05:08:24.492Z",
+  "generatedAt": "2026-12-19T12:01:22.530Z",
   "weather": {
-    "temperature": 27,
-    "shortForecast": "Mostly Cloudy",
+    "temperature": 40,
+    "shortForecast": "Partly Sunny",
     "wind": "5 mph NW",
-    "detailedForecast": "Mostly cloudy, with a low around 27. Northwest wind around 5 mph.",
+    "detailedForecast": "Partly sunny, with a high near 40. Northwest wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -1166,7 +1166,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Cloudy, 27F"
+      "detail": "Partly Sunny, 40F"
     },
     {
       "name": "Princeton University Events",
