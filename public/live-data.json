@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:11:53.499Z",
+  "generatedAt": "2026-12-20T17:19:31.133Z",
   "weather": {
     "temperature": 43,
     "shortForecast": "Sunny",
@@ -23,19 +23,6 @@
       ],
       "isoDate": "2026-12-20",
       "startHour": 0
-    },
-    {
-      "title": "Food Insecurity Task Force: Princeton Mutual Aid Network Senior Food Deliveries",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 20, 2026",
-      "timeLabel": "10:00 AM - 11:30 AM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=3954",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-20",
-      "startHour": 10
     },
     {
       "title": "Worship Service in the University Chapel",
@@ -977,7 +964,7 @@
       "iso": "2026-12-20",
       "label": "Dec 20",
       "weekday": "Sun",
-      "count": 12
+      "count": 11
     },
     {
       "iso": "2026-12-21",
@@ -1041,7 +1028,7 @@
       "name": "Municipality of Princeton",
       "url": "https://www.princetonnj.gov/RSSFeed.aspx?ModID=58&CID=All-0",
       "status": "ok",
-      "detail": "8 calendar items"
+      "detail": "7 calendar items"
     },
     {
       "name": "Princeton Garden Theatre",
