@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T17:19:31.133Z",
+  "generatedAt": "2026-12-20T21:34:54.676Z",
   "weather": {
     "temperature": 43,
-    "shortForecast": "Sunny",
-    "wind": "5 to 10 mph W",
-    "detailedForecast": "Sunny, with a high near 43. West wind 5 to 10 mph.",
+    "shortForecast": "Mostly Sunny",
+    "wind": "5 mph SW",
+    "detailedForecast": "Mostly sunny, with a high near 43. Southwest wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -50,34 +50,6 @@
       "startHour": 13
     },
     {
-      "title": "White Christmas: Sing-A-Long",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 20",
-      "timeLabel": "1:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=white-christmas-sing-a-long",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-20",
-      "startHour": 13
-    },
-    {
-      "title": "Once Upon a Time in Harlem",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 20",
-      "timeLabel": "1:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-20",
-      "startHour": 13
-    },
-    {
       "title": "Kids: Persian Storytime",
       "source": "Princeton Public Library",
       "dateLabel": "Dec 20",
@@ -106,34 +78,6 @@
       ],
       "isoDate": "2026-12-20",
       "startHour": 14
-    },
-    {
-      "title": "Fjord",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 20",
-      "timeLabel": "4:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=fjord",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-20",
-      "startHour": 16
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 20",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-20",
-      "startHour": 16
     },
     {
       "title": "Club Kid",
@@ -964,7 +908,7 @@
       "iso": "2026-12-20",
       "label": "Dec 20",
       "weekday": "Sun",
-      "count": 11
+      "count": 7
     },
     {
       "iso": "2026-12-21",
@@ -1010,7 +954,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Sunny, 43F"
+      "detail": "Mostly Sunny, 43F"
     },
     {
       "name": "Princeton University Events",
@@ -1034,7 +978,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "32 showtimes"
+      "detail": "28 showtimes"
     }
   ]
 }
