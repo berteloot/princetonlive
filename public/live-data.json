@@ -1,118 +1,15 @@
 {
-  "generatedAt": "2026-12-20T04:57:03.343Z",
+  "generatedAt": "2026-12-20T12:11:53.499Z",
   "weather": {
-    "temperature": 21,
-    "shortForecast": "Mostly Clear",
-    "wind": "0 to 5 mph NW",
-    "detailedForecast": "Mostly clear, with a low around 21. Northwest wind 0 to 5 mph.",
+    "temperature": 43,
+    "shortForecast": "Sunny",
+    "wind": "5 to 10 mph W",
+    "detailedForecast": "Sunny, with a high near 43. West wind 5 to 10 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Kids: Take & Make",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 19",
-      "timeLabel": "10:00am - 2:00pm",
-      "location": "Princeton Public Library - 3rd Floor Pop-up Programming Area",
-      "url": "https://princetonlibrary.libnet.info/event/17976890",
-      "tags": [
-        "family",
-        "culture",
-        "practical"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 10
-    },
-    {
-      "title": "Kids: Saturday Storytime!",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 19",
-      "timeLabel": "10:30am - 11:00am",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/14662020",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 10
-    },
-    {
-      "title": "Kids: Portuguese Storytime",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 19",
-      "timeLabel": "11:30am - 12:00pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/17377013",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 11
-    },
-    {
-      "title": "Film: \"Lord of the Rings: The Fellowship of the Ring\"",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 19",
-      "timeLabel": "1:00pm - 4:30pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/17724654",
-      "tags": [
-        "family",
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 13
-    },
-    {
-      "title": "Kids: Japanese Storytime",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 19",
-      "timeLabel": "1:00pm - 1:30pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/17375715",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 13
-    },
-    {
-      "title": "Kids: Chemistry Saturdays - Session 1",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 19",
-      "timeLabel": "2:00pm - 2:30pm",
-      "location": "Princeton Public Library",
-      "url": "https://princetonlibrary.libnet.info/event/17296068",
-      "tags": [
-        "family",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 14
-    },
-    {
-      "title": "Kids: Chemistry Saturdays - Session 2",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 19",
-      "timeLabel": "2:30pm - 3:00pm",
-      "location": "Princeton Public Library",
-      "url": "https://princetonlibrary.libnet.info/event/17296076",
-      "tags": [
-        "family",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 14
-    },
     {
       "title": "Adult Winter Reading Program",
       "source": "Princeton Public Library",
@@ -977,15 +874,105 @@
       ],
       "isoDate": "2026-12-25",
       "startHour": 19
+    },
+    {
+      "title": "Kids: Saturday Storytime!",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 26",
+      "timeLabel": "10:30am - 11:00am",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/14662021",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 10
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 26",
+      "timeLabel": "1:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 13
+    },
+    {
+      "title": "Kids & Teens: Drop-In Chess Sessions",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 26",
+      "timeLabel": "3:00pm - 4:00pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17737753",
+      "tags": [
+        "new",
+        "family",
+        "practical"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 15
+    },
+    {
+      "title": "Tango Practica",
+      "source": "Princeton University",
+      "dateLabel": "Dec 26",
+      "timeLabel": "4:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/tango-practica-27",
+      "tags": [],
+      "isoDate": "2026-12-26",
+      "startHour": 16
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 26",
+      "timeLabel": "4:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 16
+    },
+    {
+      "title": "Magic: The Gathering Club Meeting",
+      "source": "Princeton University",
+      "dateLabel": "Dec 26",
+      "timeLabel": "7:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/magic-gathering-club-meeting-15",
+      "tags": [
+        "new",
+        "rain"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 19
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 26",
+      "timeLabel": "7:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 19
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-19",
-      "label": "Dec 19",
-      "weekday": "Sat",
-      "count": 7
-    },
     {
       "iso": "2026-12-20",
       "label": "Dec 20",
@@ -1021,6 +1008,12 @@
       "label": "Dec 25",
       "weekday": "Fri",
       "count": 5
+    },
+    {
+      "iso": "2026-12-26",
+      "label": "Dec 26",
+      "weekday": "Sat",
+      "count": 7
     }
   ],
   "windowDays": 7,
@@ -1030,7 +1023,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Clear, 21F"
+      "detail": "Sunny, 43F"
     },
     {
       "name": "Princeton University Events",
@@ -1042,7 +1035,7 @@
       "name": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/events",
       "status": "ok",
-      "detail": "26 events"
+      "detail": "20 events"
     },
     {
       "name": "Municipality of Princeton",
