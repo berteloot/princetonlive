@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T23:53:45.893Z",
+  "generatedAt": "2026-12-20T04:57:03.343Z",
   "weather": {
     "temperature": 21,
-    "shortForecast": "Partly Cloudy",
-    "wind": "0 mph ",
-    "detailedForecast": "Partly cloudy, with a low around 21. Northwest wind around 0 mph.",
+    "shortForecast": "Mostly Clear",
+    "wind": "0 to 5 mph NW",
+    "detailedForecast": "Mostly clear, with a low around 21. Northwest wind 0 to 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -112,72 +112,6 @@
       ],
       "isoDate": "2026-12-19",
       "startHour": 14
-    },
-    {
-      "title": "Tango Practica",
-      "source": "Princeton University",
-      "dateLabel": "Dec 19",
-      "timeLabel": "4:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/tango-practica-26",
-      "tags": [],
-      "isoDate": "2026-12-19",
-      "startHour": 16
-    },
-    {
-      "title": "Magic: The Gathering Club Meeting",
-      "source": "Princeton University",
-      "dateLabel": "Dec 19",
-      "timeLabel": "7:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/magic-gathering-club-meeting-14",
-      "tags": [
-        "new",
-        "rain"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 19
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 19",
-      "timeLabel": "7:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 19
-    },
-    {
-      "title": "Fjord",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 19",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=fjord",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 19
-    },
-    {
-      "title": "Liars' Club meeting",
-      "source": "Princeton University",
-      "dateLabel": "Dec 19",
-      "timeLabel": "8:30 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/liars-club-meeting-13",
-      "tags": [
-        "rain"
-      ],
-      "isoDate": "2026-12-19",
-      "startHour": 20
     },
     {
       "title": "Adult Winter Reading Program",
@@ -1050,7 +984,7 @@
       "iso": "2026-12-19",
       "label": "Dec 19",
       "weekday": "Sat",
-      "count": 12
+      "count": 7
     },
     {
       "iso": "2026-12-20",
@@ -1096,7 +1030,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Partly Cloudy, 21F"
+      "detail": "Mostly Clear, 21F"
     },
     {
       "name": "Princeton University Events",
@@ -1120,7 +1054,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "34 showtimes"
+      "detail": "32 showtimes"
     }
   ]
 }
