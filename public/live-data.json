@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T15:14:35.044Z",
+  "generatedAt": "2026-12-21T22:38:25.141Z",
   "weather": {
-    "temperature": 51,
+    "temperature": 54,
     "shortForecast": "Sunny",
-    "wind": "10 to 15 mph W",
-    "detailedForecast": "Sunny, with a high near 51. West wind 10 to 15 mph, with gusts as high as 30 mph.",
+    "wind": "5 mph W",
+    "detailedForecast": "Sunny. High near 54, with temperatures falling to around 45 in the afternoon. West wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -123,34 +123,6 @@
       "tags": [
         "family",
         "practical"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 16
-    },
-    {
-      "title": "Fjord",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 21",
-      "timeLabel": "4:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=fjord",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 16
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 21",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
       ],
       "isoDate": "2026-12-21",
       "startHour": 16
@@ -878,7 +850,7 @@
       "iso": "2026-12-21",
       "label": "Dec 21",
       "weekday": "Mon",
-      "count": 13
+      "count": 11
     },
     {
       "iso": "2026-12-22",
@@ -924,7 +896,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Sunny, 51F"
+      "detail": "Sunny, 54F"
     },
     {
       "name": "Princeton University Events",
@@ -948,7 +920,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "26 showtimes"
+      "detail": "24 showtimes"
     }
   ]
 }
