@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-22T16:43:47.225Z",
+  "generatedAt": "2026-12-22T23:04:09.598Z",
   "weather": {
-    "temperature": 47,
-    "shortForecast": "Mostly Sunny",
-    "wind": "0 mph ",
-    "detailedForecast": "Mostly sunny, with a high near 47. Southeast wind around 0 mph.",
+    "temperature": 33,
+    "shortForecast": "Partly Cloudy",
+    "wind": "0 to 5 mph E",
+    "detailedForecast": "Partly cloudy. Low around 33, with temperatures rising to around 40 overnight. East wind 0 to 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0939f9bfcaf213a5dfcb66f601361e398709275a.001.1",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92cb825a633ba920121699e4b0e48825beb07fe1.001.1",
       "event": "Flood Watch",
-      "headline": "Flood Watch issued December 22 at 1:37AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "headline": "Flood Watch issued December 22 at 1:47PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
       "severity": "Severe",
       "url": null
     }
@@ -93,34 +93,6 @@
       ],
       "isoDate": "2026-12-22",
       "startHour": 15
-    },
-    {
-      "title": "Paper Tiger",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 22",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=paper-tiger",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-22",
-      "startHour": 16
-    },
-    {
-      "title": "Once Upon a Time in Harlem",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 22",
-      "timeLabel": "4:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-22",
-      "startHour": 16
     },
     {
       "title": "Historic Preservation Commission Meeting VIRTUAL",
@@ -348,7 +320,7 @@
       "title": "Once Upon a Time in Harlem",
       "source": "Garden Theatre",
       "dateLabel": "Dec 23",
-      "timeLabel": "4:15 PM (OC)",
+      "timeLabel": "4:15 PM",
       "location": "160 Nassau Street",
       "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
       "tags": [
@@ -376,7 +348,7 @@
       "title": "Club Kid",
       "source": "Garden Theatre",
       "dateLabel": "Dec 23",
-      "timeLabel": "7:10 PM (OC)",
+      "timeLabel": "7:10 PM",
       "location": "160 Nassau Street",
       "url": "https://www.princetongardentheatre.org/film?id=club-kid",
       "tags": [
@@ -503,6 +475,20 @@
       "startHour": 12
     },
     {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 25",
+      "timeLabel": "4:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-25",
+      "startHour": 16
+    },
+    {
       "title": "The Debut",
       "source": "Garden Theatre",
       "dateLabel": "Dec 25",
@@ -515,6 +501,20 @@
       ],
       "isoDate": "2026-12-25",
       "startHour": 16
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 25",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-25",
+      "startHour": 19
     },
     {
       "title": "The Debut",
@@ -543,6 +543,20 @@
       ],
       "isoDate": "2026-12-26",
       "startHour": 10
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 26",
+      "timeLabel": "1:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 13
     },
     {
       "title": "The Debut",
@@ -585,6 +599,20 @@
       "startHour": 16
     },
     {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 26",
+      "timeLabel": "4:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 16
+    },
+    {
       "title": "The Debut",
       "source": "Garden Theatre",
       "dateLabel": "Dec 26",
@@ -607,6 +635,20 @@
       "url": "https://www.princeton.edu/events/2026/magic-gathering-club-meeting-15",
       "tags": [
         "new",
+        "rain"
+      ],
+      "isoDate": "2026-12-26",
+      "startHour": 19
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 26",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
         "rain"
       ],
       "isoDate": "2026-12-26",
@@ -652,6 +694,20 @@
       "startHour": 11
     },
     {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 27",
+      "timeLabel": "1:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-27",
+      "startHour": 13
+    },
+    {
       "title": "The Debut",
       "source": "Garden Theatre",
       "dateLabel": "Dec 27",
@@ -666,6 +722,20 @@
       "startHour": 13
     },
     {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 27",
+      "timeLabel": "4:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-27",
+      "startHour": 16
+    },
+    {
       "title": "The Debut",
       "source": "Garden Theatre",
       "dateLabel": "Dec 27",
@@ -678,6 +748,20 @@
       ],
       "isoDate": "2026-12-27",
       "startHour": 16
+    },
+    {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 27",
+      "timeLabel": "7:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-27",
+      "startHour": 19
     },
     {
       "title": "The Debut",
@@ -723,6 +807,62 @@
       "startHour": 12
     },
     {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 28",
+      "timeLabel": "1:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 13
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 28",
+      "timeLabel": "1:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 13
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 28",
+      "timeLabel": "4:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 16
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 28",
+      "timeLabel": "4:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 16
+    },
+    {
       "title": "Council Meeting",
       "source": "Municipality of Princeton",
       "dateLabel": "December 28, 2026",
@@ -735,6 +875,34 @@
       ],
       "isoDate": "2026-12-28",
       "startHour": 19
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 28",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 19
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Dec 28",
+      "timeLabel": "7:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 19
     }
   ],
   "days": [
@@ -742,7 +910,7 @@
       "iso": "2026-12-22",
       "label": "Dec 22",
       "weekday": "Tue",
-      "count": 13
+      "count": 11
     },
     {
       "iso": "2026-12-23",
@@ -760,25 +928,25 @@
       "iso": "2026-12-25",
       "label": "Dec 25",
       "weekday": "Fri",
-      "count": 5
+      "count": 7
     },
     {
       "iso": "2026-12-26",
       "label": "Dec 26",
       "weekday": "Sat",
-      "count": 7
+      "count": 10
     },
     {
       "iso": "2026-12-27",
       "label": "Dec 27",
       "weekday": "Sun",
-      "count": 5
+      "count": 8
     },
     {
       "iso": "2026-12-28",
       "label": "Dec 28",
       "weekday": "Mon",
-      "count": 3
+      "count": 9
     }
   ],
   "windowDays": 7,
@@ -788,7 +956,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Sunny, 47F"
+      "detail": "Partly Cloudy, 33F"
     },
     {
       "name": "Princeton University Events",
@@ -812,7 +980,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "22 showtimes"
+      "detail": "57 showtimes"
     }
   ]
 }
