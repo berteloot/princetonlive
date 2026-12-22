@@ -1,174 +1,23 @@
 {
-  "generatedAt": "2026-12-21T22:38:25.141Z",
+  "generatedAt": "2026-12-22T06:41:53.347Z",
   "weather": {
-    "temperature": 54,
-    "shortForecast": "Sunny",
+    "temperature": 29,
+    "shortForecast": "Clear",
     "wind": "5 mph W",
-    "detailedForecast": "Sunny. High near 54, with temperatures falling to around 45 in the afternoon. West wind around 5 mph.",
+    "detailedForecast": "Clear, with a low around 29. West wind around 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0939f9bfcaf213a5dfcb66f601361e398709275a.001.1",
+      "event": "Flood Watch",
+      "headline": "Flood Watch issued December 22 at 1:37AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "severity": "Severe",
+      "url": null
+    }
+  ],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Fall 2026 Painting & Drawing Classes Show",
-      "source": "Princeton University",
-      "dateLabel": "Dec 21",
-      "timeLabel": "9:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/fall-2026-painting-drawing-classes-show-9",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 9
-    },
-    {
-      "title": "Fall 2026 Media Arts Classes Show",
-      "source": "Princeton University",
-      "dateLabel": "Dec 21",
-      "timeLabel": "9:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/fall-2026-media-arts-classes-show",
-      "tags": [
-        "new",
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 9
-    },
-    {
-      "title": "Tech Help for Seniors",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 21",
-      "timeLabel": "9:00am - 12:00pm",
-      "location": "Princeton Public Library - Tech Center",
-      "url": "https://princetonlibrary.libnet.info/event/17971263",
-      "tags": [
-        "new",
-        "practical"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 9
-    },
-    {
-      "title": "Workshop: Writers Room",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 21",
-      "timeLabel": "10:00am - 12:00pm",
-      "location": "Princeton Public Library - Tower Room",
-      "url": "https://princetonlibrary.libnet.info/event/15466923",
-      "tags": [
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 10
-    },
-    {
-      "title": "Kids: Playtime Fun: Music & Movement",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 21",
-      "timeLabel": "10:30am - 12:00pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/14760895",
-      "tags": [
-        "new",
-        "family",
-        "culture",
-        "rain",
-        "practical"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 10
-    },
-    {
-      "title": "English Conversation (in person)",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 21",
-      "timeLabel": "12:00pm - 1:30pm",
-      "location": "Princeton Public Library - Quiet Room",
-      "url": "https://princetonlibrary.libnet.info/event/16932171",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 12
-    },
-    {
-      "title": "Kids & Teens: DIY Paper Circuit Decorations",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 21",
-      "timeLabel": "4:00pm - 5:00pm",
-      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
-      "url": "https://princetonlibrary.libnet.info/event/17936530",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 16
-    },
-    {
-      "title": "Catherine Project Weekly Book Discussion Series",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 21",
-      "timeLabel": "4:00pm - 5:30pm",
-      "location": "Princeton Public Library - Tower Room",
-      "url": "https://princetonlibrary.libnet.info/event/17155827",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 16
-    },
-    {
-      "title": "Catherine Project Book Discussion Series",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 21",
-      "timeLabel": "6:00pm - 7:30pm",
-      "location": "Princeton Public Library - Tower Room",
-      "url": "https://princetonlibrary.libnet.info/event/17294112",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 18
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 21",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 19
-    },
-    {
-      "title": "Once Upon a Time in Harlem",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 21",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=once-upon-a-time-in-harlem",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-21",
-      "startHour": 19
-    },
     {
       "title": "Fall 2026 Painting & Drawing Classes Show",
       "source": "Princeton University",
@@ -843,15 +692,52 @@
       ],
       "isoDate": "2026-12-27",
       "startHour": 19
+    },
+    {
+      "title": "Kids: Playtime Fun: Visit To the Vet",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 28",
+      "timeLabel": "10:30am - 12:00pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/14760838",
+      "tags": [
+        "new",
+        "family",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 10
+    },
+    {
+      "title": "English Conversation (in person)",
+      "source": "Princeton Public Library",
+      "dateLabel": "Dec 28",
+      "timeLabel": "12:00pm - 1:30pm",
+      "location": "Princeton Public Library - Quiet Room",
+      "url": "https://princetonlibrary.libnet.info/event/16932172",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 12
+    },
+    {
+      "title": "Council Meeting",
+      "source": "Municipality of Princeton",
+      "dateLabel": "December 28, 2026",
+      "timeLabel": "07:00 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=7934",
+      "tags": [
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2026-12-28",
+      "startHour": 19
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-21",
-      "label": "Dec 21",
-      "weekday": "Mon",
-      "count": 11
-    },
     {
       "iso": "2026-12-22",
       "label": "Dec 22",
@@ -887,6 +773,12 @@
       "label": "Dec 27",
       "weekday": "Sun",
       "count": 5
+    },
+    {
+      "iso": "2026-12-28",
+      "label": "Dec 28",
+      "weekday": "Mon",
+      "count": 3
     }
   ],
   "windowDays": 7,
@@ -896,7 +788,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Sunny, 54F"
+      "detail": "Clear, 29F"
     },
     {
       "name": "Princeton University Events",
@@ -908,7 +800,7 @@
       "name": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/events",
       "status": "ok",
-      "detail": "19 events"
+      "detail": "14 events"
     },
     {
       "name": "Municipality of Princeton",
@@ -920,7 +812,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "24 showtimes"
+      "detail": "22 showtimes"
     }
   ]
 }
