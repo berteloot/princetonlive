@@ -1,17 +1,24 @@
 {
-  "generatedAt": "2026-12-23T05:58:14.579Z",
+  "generatedAt": "2026-12-23T13:45:17.926Z",
   "weather": {
-    "temperature": 33,
+    "temperature": 64,
     "shortForecast": "Mostly Cloudy",
-    "wind": "0 to 5 mph NE",
-    "detailedForecast": "Mostly cloudy. Low around 33, with temperatures rising to around 40 overnight. Northeast wind 0 to 5 mph.",
+    "wind": "5 to 10 mph SE",
+    "detailedForecast": "Mostly cloudy, with a high near 64. Southeast wind 5 to 10 mph, with gusts as high as 25 mph. New rainfall amounts less than a tenth of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92cb825a633ba920121699e4b0e48825beb07fe1.001.1",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.457462206abff113a19f02447b18ccc859a80b85.006.1",
+      "event": "Coastal Flood Watch",
+      "headline": "Coastal Flood Watch issued December 23 at 4:08AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "severity": "Moderate",
+      "url": null
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.717398ba91b471ae44cb9385b720047aa7817671.001.1",
       "event": "Flood Watch",
-      "headline": "Flood Watch issued December 22 at 1:47PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "headline": "Flood Watch issued December 23 at 1:52AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
       "severity": "Severe",
       "url": null
     }
@@ -942,7 +949,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Cloudy, 33F"
+      "detail": "Mostly Cloudy, 64F"
     },
     {
       "name": "Princeton University Events",
