@@ -1,31 +1,38 @@
 {
-  "generatedAt": "2026-12-24T10:18:08.166Z",
+  "generatedAt": "2026-12-24T18:43:05.100Z",
   "weather": {
-    "temperature": 57,
-    "shortForecast": "Rain",
-    "wind": "20 mph S",
-    "detailedForecast": "Rain and a slight chance of thunderstorms. Cloudy, with a low around 57. South wind around 20 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+    "temperature": 66,
+    "shortForecast": "Light Rain",
+    "wind": "5 to 10 mph S",
+    "detailedForecast": "Rain and a slight chance of thunderstorms. Cloudy, with a high near 66. South wind 5 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d811fb2db9589329544cf4634ddb2d91176b276.001.1",
       "event": "Flood Watch",
-      "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "headline": "Flood Watch issued December 24 at 1:36PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
       "severity": "Severe",
       "url": null
     },
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-      "event": "Wind Advisory",
-      "headline": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-      "severity": "Moderate",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eca5676fe1f603776358c2bb365bb24a166c436d.001.1",
+      "event": "Flood Warning",
+      "headline": "Flood Warning issued December 24 at 1:18PM EST until December 24 at 5:15PM EST by NWS Mount Holly NJ",
+      "severity": "Severe",
       "url": null
     },
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60774c28295814b643926a7f834d707705a167d6.004.1",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c8c9e5eda3df0accb1f3ece8bf76c7a24b213582.004.1",
       "event": "Coastal Flood Warning",
-      "headline": "Coastal Flood Warning issued December 23 at 8:48PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "headline": "Coastal Flood Warning issued December 24 at 12:57PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "severity": "Severe",
+      "url": null
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d7afcbc35ce14a637385147ee5fcf4e6cf3e549e.001.1",
+      "event": "Flood Warning",
+      "headline": "Flood Warning issued December 24 at 8:54AM EST until December 24 at 2:45PM EST by NWS Mount Holly NJ",
       "severity": "Severe",
       "url": null
     }
@@ -55,48 +62,6 @@
       ],
       "isoDate": "2026-12-24",
       "startHour": 0
-    },
-    {
-      "title": "The Polar Express",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 24",
-      "timeLabel": "10:00 AM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=polar-express",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-24",
-      "startHour": 10
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 24",
-      "timeLabel": "1:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-24",
-      "startHour": 13
-    },
-    {
-      "title": "The Debut",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 24",
-      "timeLabel": "1:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-24",
-      "startHour": 13
     },
     {
       "title": "Christmas Eve Worship Service",
@@ -837,7 +802,7 @@
       "iso": "2026-12-24",
       "label": "Dec 24",
       "weekday": "Thu",
-      "count": 6
+      "count": 3
     },
     {
       "iso": "2026-12-25",
@@ -883,7 +848,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Rain, 57F"
+      "detail": "Light Rain, 66F"
     },
     {
       "name": "Princeton University Events",
@@ -907,7 +872,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "61 showtimes"
+      "detail": "58 showtimes"
     }
   ]
 }
