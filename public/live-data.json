@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-25T10:28:03.591Z",
+  "generatedAt": "2026-12-25T18:42:26.925Z",
   "weather": {
-    "temperature": 35,
-    "shortForecast": "Light Rain",
-    "wind": "15 mph NW",
-    "detailedForecast": "Rain. Cloudy, with a low around 35. Northwest wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
+    "temperature": 38,
+    "shortForecast": "Partly Sunny",
+    "wind": "15 to 20 mph W",
+    "detailedForecast": "Partly sunny, with a high near 38. West wind 15 to 20 mph, with gusts as high as 35 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
-  "alerts": [
-    {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9febcbff5fa4f0984af5207d2bda81eac76ae1e.002.1",
-      "event": "Flood Watch",
-      "headline": "Flood Watch issued December 24 at 11:12PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-      "severity": "Severe",
-      "url": null
-    }
-  ],
+  "alerts": [],
   "alertsAvailable": true,
   "events": [
     {
@@ -887,7 +879,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Light Rain, 35F"
+      "detail": "Partly Sunny, 38F"
     },
     {
       "name": "Princeton University Events",
