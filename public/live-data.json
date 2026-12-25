@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T18:43:05.100Z",
+  "generatedAt": "2026-12-25T01:19:03.830Z",
   "weather": {
-    "temperature": 66,
+    "temperature": 35,
     "shortForecast": "Light Rain",
-    "wind": "5 to 10 mph S",
-    "detailedForecast": "Rain and a slight chance of thunderstorms. Cloudy, with a high near 66. South wind 5 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+    "wind": "10 to 15 mph W",
+    "detailedForecast": "Rain. Cloudy, with a low around 35. West wind 10 to 15 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [
@@ -12,27 +12,6 @@
       "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d811fb2db9589329544cf4634ddb2d91176b276.001.1",
       "event": "Flood Watch",
       "headline": "Flood Watch issued December 24 at 1:36PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-      "severity": "Severe",
-      "url": null
-    },
-    {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eca5676fe1f603776358c2bb365bb24a166c436d.001.1",
-      "event": "Flood Warning",
-      "headline": "Flood Warning issued December 24 at 1:18PM EST until December 24 at 5:15PM EST by NWS Mount Holly NJ",
-      "severity": "Severe",
-      "url": null
-    },
-    {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c8c9e5eda3df0accb1f3ece8bf76c7a24b213582.004.1",
-      "event": "Coastal Flood Warning",
-      "headline": "Coastal Flood Warning issued December 24 at 12:57PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "severity": "Severe",
-      "url": null
-    },
-    {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d7afcbc35ce14a637385147ee5fcf4e6cf3e549e.001.1",
-      "event": "Flood Warning",
-      "headline": "Flood Warning issued December 24 at 8:54AM EST until December 24 at 2:45PM EST by NWS Mount Holly NJ",
       "severity": "Severe",
       "url": null
     }
@@ -62,19 +41,6 @@
       ],
       "isoDate": "2026-12-24",
       "startHour": 0
-    },
-    {
-      "title": "Christmas Eve Worship Service",
-      "source": "Princeton University",
-      "dateLabel": "Dec 24",
-      "timeLabel": "7:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/christmas-eve-worship-service",
-      "tags": [
-        "culture"
-      ],
-      "isoDate": "2026-12-24",
-      "startHour": 19
     },
     {
       "title": "Christmas - Municipal Offices Closed",
@@ -802,7 +768,7 @@
       "iso": "2026-12-24",
       "label": "Dec 24",
       "weekday": "Thu",
-      "count": 3
+      "count": 2
     },
     {
       "iso": "2026-12-25",
@@ -848,7 +814,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Light Rain, 66F"
+      "detail": "Light Rain, 35F"
     },
     {
       "name": "Princeton University Events",
