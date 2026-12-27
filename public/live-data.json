@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T21:47:28.107Z",
+  "generatedAt": "2026-12-27T05:41:49.508Z",
   "weather": {
-    "temperature": 46,
+    "temperature": 27,
     "shortForecast": "Mostly Cloudy",
-    "wind": "5 mph SW",
-    "detailedForecast": "Mostly cloudy, with a high near 46. Southwest wind around 5 mph.",
+    "wind": "0 mph ",
+    "detailedForecast": "Mostly cloudy, with a low around 27. West wind around 0 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [
@@ -25,88 +25,6 @@
   ],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "Kids: Saturday Storytime!",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 26",
-      "timeLabel": "10:30am - 11:00am",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/14662021",
-      "tags": [
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-26",
-      "startHour": 10
-    },
-    {
-      "title": "Kids & Teens: Drop-In Chess Sessions",
-      "source": "Princeton Public Library",
-      "dateLabel": "Dec 26",
-      "timeLabel": "3:00pm - 4:00pm",
-      "location": "Princeton Public Library - Story Room",
-      "url": "https://princetonlibrary.libnet.info/event/17737753",
-      "tags": [
-        "new",
-        "family",
-        "practical"
-      ],
-      "isoDate": "2026-12-26",
-      "startHour": 15
-    },
-    {
-      "title": "Tango Practica",
-      "source": "Princeton University",
-      "dateLabel": "Dec 26",
-      "timeLabel": "4:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/tango-practica-27",
-      "tags": [],
-      "isoDate": "2026-12-26",
-      "startHour": 16
-    },
-    {
-      "title": "Magic: The Gathering Club Meeting",
-      "source": "Princeton University",
-      "dateLabel": "Dec 26",
-      "timeLabel": "7:00 PM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/magic-gathering-club-meeting-15",
-      "tags": [
-        "new",
-        "rain"
-      ],
-      "isoDate": "2026-12-26",
-      "startHour": 19
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 26",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-26",
-      "startHour": 19
-    },
-    {
-      "title": "The Debut",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 26",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-26",
-      "startHour": 19
-    },
     {
       "title": "Adult Winter Reading Program",
       "source": "Princeton Public Library",
@@ -800,15 +718,131 @@
       ],
       "isoDate": "2027-01-01",
       "startHour": 19
+    },
+    {
+      "title": "Kids: Saturday Storytime!",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 02",
+      "timeLabel": "10:30am - 11:00am",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17999240",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2027-01-02",
+      "startHour": 10
+    },
+    {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 2",
+      "timeLabel": "1:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-02",
+      "startHour": 13
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 2",
+      "timeLabel": "1:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-02",
+      "startHour": 13
+    },
+    {
+      "title": "Baha'i Devotional Gathering",
+      "source": "Princeton University",
+      "dateLabel": "Jan 2",
+      "timeLabel": "2:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/bahai-devotional-gathering-4",
+      "tags": [
+        "culture"
+      ],
+      "isoDate": "2027-01-02",
+      "startHour": 14
+    },
+    {
+      "title": "Men's Ice Hockey vs UMass Lowell",
+      "source": "Princeton University",
+      "dateLabel": "Jan 2",
+      "timeLabel": "4:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/mens-ice-hockey-vs-umass-lowell-0",
+      "tags": [],
+      "isoDate": "2027-01-02",
+      "startHour": 16
+    },
+    {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 2",
+      "timeLabel": "4:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-02",
+      "startHour": 16
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 2",
+      "timeLabel": "4:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-02",
+      "startHour": 16
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 2",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-02",
+      "startHour": 19
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 2",
+      "timeLabel": "7:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-02",
+      "startHour": 19
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-26",
-      "label": "Dec 26",
-      "weekday": "Sat",
-      "count": 6
-    },
     {
       "iso": "2026-12-27",
       "label": "Dec 27",
@@ -844,6 +878,12 @@
       "label": "Jan 1",
       "weekday": "Fri",
       "count": 8
+    },
+    {
+      "iso": "2027-01-02",
+      "label": "Jan 2",
+      "weekday": "Sat",
+      "count": 9
     }
   ],
   "windowDays": 7,
@@ -853,7 +893,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Cloudy, 46F"
+      "detail": "Mostly Cloudy, 27F"
     },
     {
       "name": "Princeton University Events",
@@ -877,7 +917,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "58 showtimes"
+      "detail": "62 showtimes"
     }
   ]
 }
