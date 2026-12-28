@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T19:44:35.271Z",
+  "generatedAt": "2026-12-28T01:03:48.869Z",
   "weather": {
-    "temperature": 48,
-    "shortForecast": "Cloudy",
-    "wind": "0 mph ",
-    "detailedForecast": "Cloudy, with a high near 48. East wind around 0 mph.",
+    "temperature": 40,
+    "shortForecast": "Light Rain",
+    "wind": "5 to 15 mph NE",
+    "detailedForecast": "Rain. Mostly cloudy, with a low around 40. Northeast wind 5 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [
@@ -38,73 +38,6 @@
       ],
       "isoDate": "2026-12-27",
       "startHour": 0
-    },
-    {
-      "title": "Worship Service in the University Chapel",
-      "source": "Princeton University",
-      "dateLabel": "Dec 27",
-      "timeLabel": "11:00 AM",
-      "location": "Princeton campus",
-      "url": "https://www.princeton.edu/events/2026/worship-service-university-chapel-16",
-      "tags": [],
-      "isoDate": "2026-12-27",
-      "startHour": 11
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 27",
-      "timeLabel": "4:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-27",
-      "startHour": 16
-    },
-    {
-      "title": "The Debut",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 27",
-      "timeLabel": "4:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-27",
-      "startHour": 16
-    },
-    {
-      "title": "Fjord",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 27",
-      "timeLabel": "7:00 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=fjord",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-27",
-      "startHour": 19
-    },
-    {
-      "title": "The Debut",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 27",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-27",
-      "startHour": 19
     },
     {
       "title": "Kids: Playtime Fun: Visit To the Vet",
@@ -819,7 +752,7 @@
       "iso": "2026-12-27",
       "label": "Dec 27",
       "weekday": "Sun",
-      "count": 6
+      "count": 1
     },
     {
       "iso": "2026-12-28",
@@ -865,7 +798,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Cloudy, 48F"
+      "detail": "Light Rain, 40F"
     },
     {
       "name": "Princeton University Events",
@@ -889,7 +822,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "60 showtimes"
+      "detail": "56 showtimes"
     }
   ]
 }
