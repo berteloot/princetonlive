@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T07:02:48.915Z",
+  "generatedAt": "2026-12-29T17:14:53.446Z",
   "weather": {
-    "temperature": 37,
+    "temperature": 46,
     "shortForecast": "Mostly Cloudy",
-    "wind": "15 mph NW",
-    "detailedForecast": "Mostly cloudy, with a low around 37. Northwest wind around 15 mph, with gusts as high as 30 mph. New rainfall amounts less than a tenth of an inch possible.",
+    "wind": "10 to 15 mph NW",
+    "detailedForecast": "Mostly cloudy, with a high near 46. Northwest wind 10 to 15 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -949,7 +949,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Mostly Cloudy, 37F"
+      "detail": "Mostly Cloudy, 46F"
     },
     {
       "name": "Princeton University Events",
