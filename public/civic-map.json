@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T17:22:17.057Z",
-  "release": "ACS 2024 5-year",
+  "generatedAt": "2027-01-01T23:36:20.730Z",
+  "release": "ACS 2023 5-year",
   "privacy": "Block-group public data only. PrincetonLive does not publish individual voter, household, or address-level records.",
   "geography": "census block groups",
   "viewBox": "0 0 100 72",
@@ -20,10 +20,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 158681,
-      "population": 2284,
-      "children": 620,
-      "childShare": 0.2714535901926445
+      "income": 170000,
+      "population": 2179,
+      "children": 585,
+      "childShare": 0.2684717760440569
     },
     {
       "geoid": "340210042031",
@@ -41,9 +41,9 @@
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
       "income": 250001,
-      "population": 1136,
-      "children": 255,
-      "childShare": 0.2244718309859155
+      "population": 1103,
+      "children": 306,
+      "childShare": 0.2774252039891206
     },
     {
       "geoid": "340210042041",
@@ -60,10 +60,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": null,
-      "population": 3173,
-      "children": 238,
-      "childShare": 0.07500787897888433
+      "income": 79058,
+      "population": 2927,
+      "children": 225,
+      "childShare": 0.07687051588657329
     },
     {
       "geoid": "340210042051",
@@ -80,10 +80,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 117750,
-      "population": 1629,
-      "children": 329,
-      "childShare": 0.2019643953345611
+      "income": 96688,
+      "population": 1358,
+      "children": 213,
+      "childShare": 0.1568483063328424
     },
     {
       "geoid": "340210042061",
@@ -100,10 +100,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 130625,
-      "population": 1289,
-      "children": 492,
-      "childShare": 0.3816912335143522
+      "income": 154750,
+      "population": 1281,
+      "children": 507,
+      "childShare": 0.3957845433255269
     },
     {
       "geoid": "340210045011",
@@ -121,9 +121,9 @@
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
       "income": null,
-      "population": 2352,
-      "children": 4,
-      "childShare": 0.0017006802721088435
+      "population": 2421,
+      "children": 3,
+      "childShare": 0.0012391573729863693
     },
     {
       "geoid": "340210045021",
@@ -141,9 +141,9 @@
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
       "income": null,
-      "population": 478,
-      "children": 62,
-      "childShare": 0.1297071129707113
+      "population": 480,
+      "children": 83,
+      "childShare": 0.17291666666666666
     },
     {
       "geoid": "340210040002",
@@ -160,10 +160,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 87379,
-      "population": 1773,
-      "children": 286,
-      "childShare": 0.16130851663846588
+      "income": 93438,
+      "population": 1964,
+      "children": 336,
+      "childShare": 0.1710794297352342
     },
     {
       "geoid": "340210042032",
@@ -180,10 +180,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 207208,
-      "population": 1617,
-      "children": 426,
-      "childShare": 0.2634508348794063
+      "income": 203333,
+      "population": 1652,
+      "children": 465,
+      "childShare": 0.2814769975786925
     },
     {
       "geoid": "340210042042",
@@ -201,9 +201,9 @@
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
       "income": 250001,
-      "population": 625,
-      "children": 155,
-      "childShare": 0.248
+      "population": 657,
+      "children": 150,
+      "childShare": 0.228310502283105
     },
     {
       "geoid": "340210042052",
@@ -221,9 +221,9 @@
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
       "income": 250001,
-      "population": 3728,
-      "children": 1286,
-      "childShare": 0.3449570815450644
+      "population": 3822,
+      "children": 1357,
+      "childShare": 0.3550497121925693
     },
     {
       "geoid": "340210042062",
@@ -240,10 +240,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 212500,
-      "population": 1112,
-      "children": 201,
-      "childShare": 0.18075539568345322
+      "income": 184792,
+      "population": 947,
+      "children": 169,
+      "childShare": 0.17845828933474128
     },
     {
       "geoid": "340210045012",
@@ -260,10 +260,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 199792,
-      "population": 983,
-      "children": 35,
-      "childShare": 0.03560528992878942
+      "income": 142679,
+      "population": 1043,
+      "children": 17,
+      "childShare": 0.016299137104506232
     },
     {
       "geoid": "340210045022",
@@ -280,10 +280,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 250001,
-      "population": 543,
-      "children": 103,
-      "childShare": 0.18968692449355432
+      "income": 246250,
+      "population": 570,
+      "children": 77,
+      "childShare": 0.13508771929824562
     },
     {
       "geoid": "340210040003",
@@ -300,10 +300,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 150348,
-      "population": 558,
-      "children": 13,
-      "childShare": 0.023297491039426525
+      "income": null,
+      "population": 455,
+      "children": 0,
+      "childShare": 0
     },
     {
       "geoid": "340210042033",
@@ -321,9 +321,9 @@
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
       "income": 250001,
-      "population": 779,
-      "children": 220,
-      "childShare": 0.28241335044929394
+      "population": 611,
+      "children": 92,
+      "childShare": 0.15057283142389524
     },
     {
       "geoid": "340210042043",
@@ -340,10 +340,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 190900,
-      "population": 912,
-      "children": 246,
-      "childShare": 0.26973684210526316
+      "income": 182600,
+      "population": 811,
+      "children": 239,
+      "childShare": 0.29469790382244143
     },
     {
       "geoid": "340210045013",
@@ -360,10 +360,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 201250,
-      "population": 1303,
-      "children": 199,
-      "childShare": 0.15272448196469685
+      "income": 204375,
+      "population": 1381,
+      "children": 231,
+      "childShare": 0.16727009413468502
     },
     {
       "geoid": "340210040004",
@@ -380,10 +380,10 @@
       "democratShare": 0.8107767449188593,
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
-      "income": 112639,
-      "population": 1090,
-      "children": 202,
-      "childShare": 0.1853211009174312
+      "income": 108636,
+      "population": 1206,
+      "children": 286,
+      "childShare": 0.23714759535655058
     },
     {
       "geoid": "340210042044",
@@ -401,9 +401,9 @@
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
       "income": 250001,
-      "population": 1352,
-      "children": 417,
-      "childShare": 0.3084319526627219
+      "population": 1456,
+      "children": 439,
+      "childShare": 0.301510989010989
     },
     {
       "geoid": "340210045014",
@@ -421,9 +421,9 @@
       "republicanShare": 0.15983929415471876,
       "otherShare": 0.029383960926421933,
       "income": null,
-      "population": 2040,
-      "children": 0,
-      "childShare": 0
+      "population": 2127,
+      "children": 5,
+      "childShare": 0.0023507287259050304
     }
   ],
   "highlights": [
@@ -440,42 +440,42 @@
       "title": "Most children under 18",
       "label": "northeast Princeton",
       "tract": "Block group 2, tract 42.05",
-      "value": "1,286",
-      "rawValue": 1286
+      "value": "1,357",
+      "rawValue": 1357
     },
     {
       "key": "childShare",
       "title": "Largest child share of population",
       "label": "northeast Princeton",
       "tract": "Block group 1, tract 42.06",
-      "value": "38.2%",
-      "rawValue": 0.3816912335143522
+      "value": "39.6%",
+      "rawValue": 0.3957845433255269
     }
   ],
   "benchmarks": {
     "income": {
       "label": "U.S. median household income",
-      "value": 80734,
+      "value": 78538,
       "unit": "currency",
-      "release": "ACS 2024 5-year",
-      "sourceName": "U.S. Census API / ACS 2024 5-year",
-      "sourceUrl": "https://api.census.gov/data/2024/acs/acs5?get=NAME%2CB19013_001E%2CB01001_001E%2CB01001_003E%2CB01001_004E%2CB01001_005E%2CB01001_006E%2CB01001_027E%2CB01001_028E%2CB01001_029E%2CB01001_030E&for=us%3A1"
+      "release": "ACS 2023 5-year",
+      "sourceName": "U.S. Census API / ACS 2023 5-year",
+      "sourceUrl": "https://api.census.gov/data/2023/acs/acs5?get=NAME%2CB19013_001E%2CB01001_001E%2CB01001_003E%2CB01001_004E%2CB01001_005E%2CB01001_006E%2CB01001_027E%2CB01001_028E%2CB01001_029E%2CB01001_030E&for=us%3A1"
     },
     "children": {
       "label": "U.S. average residents under 18 per census block group",
-      "value": 302.8566002603523,
+      "value": 303.38144083576384,
       "unit": "number",
-      "release": "ACS 2024 5-year",
-      "sourceName": "U.S. Census API / ACS 2024 5-year + TIGERweb block-group count",
-      "sourceUrl": "https://api.census.gov/data/2024/acs/acs5?get=NAME%2CB19013_001E%2CB01001_001E%2CB01001_003E%2CB01001_004E%2CB01001_005E%2CB01001_006E%2CB01001_027E%2CB01001_028E%2CB01001_029E%2CB01001_030E&for=us%3A1"
+      "release": "ACS 2023 5-year",
+      "sourceName": "U.S. Census API / ACS 2023 5-year + TIGERweb block-group count",
+      "sourceUrl": "https://api.census.gov/data/2023/acs/acs5?get=NAME%2CB19013_001E%2CB01001_001E%2CB01001_003E%2CB01001_004E%2CB01001_005E%2CB01001_006E%2CB01001_027E%2CB01001_028E%2CB01001_029E%2CB01001_030E&for=us%3A1"
     },
     "childShare": {
       "label": "U.S. share of population under 18",
-      "value": 0.21950700302161547,
+      "value": 0.22156437633011153,
       "unit": "percent",
-      "release": "ACS 2024 5-year",
-      "sourceName": "U.S. Census API / ACS 2024 5-year",
-      "sourceUrl": "https://api.census.gov/data/2024/acs/acs5?get=NAME%2CB19013_001E%2CB01001_001E%2CB01001_003E%2CB01001_004E%2CB01001_005E%2CB01001_006E%2CB01001_027E%2CB01001_028E%2CB01001_029E%2CB01001_030E&for=us%3A1"
+      "release": "ACS 2023 5-year",
+      "sourceName": "U.S. Census API / ACS 2023 5-year",
+      "sourceUrl": "https://api.census.gov/data/2023/acs/acs5?get=NAME%2CB19013_001E%2CB01001_001E%2CB01001_003E%2CB01001_004E%2CB01001_005E%2CB01001_006E%2CB01001_027E%2CB01001_028E%2CB01001_029E%2CB01001_030E&for=us%3A1"
     },
     "voting": {
       "label": "U.S. 2024 presidential popular-vote margin",
@@ -691,8 +691,8 @@
       "url": "https://www.nj.gov/education/spr/"
     }
   ],
-  "censusSource": "U.S. Census API / ACS 2024 5-year",
-  "censusSourceUrl": "https://api.census.gov/data/2024/acs/acs5?get=NAME%2CB19013_001E%2CB01001_001E%2CB01001_003E%2CB01001_004E%2CB01001_005E%2CB01001_006E%2CB01001_027E%2CB01001_028E%2CB01001_029E%2CB01001_030E&for=us%3A1",
+  "censusSource": "U.S. Census API / ACS 2023 5-year",
+  "censusSourceUrl": "https://api.census.gov/data/2023/acs/acs5?get=NAME%2CB19013_001E%2CB01001_001E%2CB01001_003E%2CB01001_004E%2CB01001_005E%2CB01001_006E%2CB01001_027E%2CB01001_028E%2CB01001_029E%2CB01001_030E&for=us%3A1",
   "mapProjection": {
     "minLon": -74.72217699995635,
     "maxLon": -74.61748400040211,
