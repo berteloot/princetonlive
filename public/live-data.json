@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T06:50:29.389Z",
+  "generatedAt": "2027-01-01T17:22:12.802Z",
   "weather": {
-    "temperature": 22,
-    "shortForecast": "Clear",
-    "wind": "0 mph ",
-    "detailedForecast": "Clear, with a low around 22. West wind around 0 mph.",
+    "temperature": 45,
+    "shortForecast": "Mostly Sunny",
+    "wind": "0 to 5 mph SW",
+    "detailedForecast": "Mostly sunny, with a high near 45. Southwest wind 0 to 5 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
@@ -1317,7 +1317,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Clear, 22F"
+      "detail": "Mostly Sunny, 45F"
     },
     {
       "name": "Princeton University Events",
