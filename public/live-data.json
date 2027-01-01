@@ -1,56 +1,15 @@
 {
-  "generatedAt": "2026-12-31T21:23:13.744Z",
+  "generatedAt": "2027-01-01T06:50:29.389Z",
   "weather": {
-    "temperature": 45,
-    "shortForecast": "Sunny",
-    "wind": "5 mph NW",
-    "detailedForecast": "Sunny, with a high near 45. Northwest wind around 5 mph.",
+    "temperature": 22,
+    "shortForecast": "Clear",
+    "wind": "0 mph ",
+    "detailedForecast": "Clear, with a low around 22. West wind around 0 mph.",
     "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.3573&lon=-74.6672"
   },
   "alerts": [],
   "alertsAvailable": true,
   "events": [
-    {
-      "title": "New Year's Eve - Municipal Offices Closed",
-      "source": "Municipality of Princeton",
-      "dateLabel": "December 31, 2026",
-      "timeLabel": "12:00 AM - 11:59 PM",
-      "location": "Princeton, NJ 08540",
-      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=6351",
-      "tags": [
-        "practical"
-      ],
-      "isoDate": "2026-12-31",
-      "startHour": 0
-    },
-    {
-      "title": "Club Kid",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 31",
-      "timeLabel": "7:10 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-31",
-      "startHour": 19
-    },
-    {
-      "title": "The Debut",
-      "source": "Garden Theatre",
-      "dateLabel": "Dec 31",
-      "timeLabel": "7:15 PM",
-      "location": "160 Nassau Street",
-      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
-      "tags": [
-        "culture",
-        "rain"
-      ],
-      "isoDate": "2026-12-31",
-      "startHour": 19
-    },
     {
       "title": "New Year's Day - Municipal Offices Closed",
       "source": "Municipality of Princeton",
@@ -692,6 +651,20 @@
       "startHour": 15
     },
     {
+      "title": "Mercer County Community ID",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 05",
+      "timeLabel": "4:00pm - 6:30pm",
+      "location": "Princeton Public Library - Conference Room",
+      "url": "https://princetonlibrary.libnet.info/event/17392637",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2027-01-05",
+      "startHour": 16
+    },
+    {
       "title": "Film: \"The Odyssey\"",
       "source": "Princeton Public Library",
       "dateLabel": "Jan 05",
@@ -701,20 +674,6 @@
       "tags": [
         "culture",
         "rain",
-        "practical"
-      ],
-      "isoDate": "2027-01-05",
-      "startHour": 16
-    },
-    {
-      "title": "Mercer County Community ID",
-      "source": "Princeton Public Library",
-      "dateLabel": "Jan 05",
-      "timeLabel": "4:00pm - 6:30pm",
-      "location": "Princeton Public Library - Conference Room",
-      "url": "https://princetonlibrary.libnet.info/event/17392637",
-      "tags": [
-        "family",
         "practical"
       ],
       "isoDate": "2027-01-05",
@@ -977,6 +936,20 @@
       "startHour": 13
     },
     {
+      "title": "Introduction to American Mah Jongg",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 06",
+      "timeLabel": "4:00pm - 6:00pm",
+      "location": "Princeton Public Library - Community Room",
+      "url": "https://princetonlibrary.libnet.info/event/18145923",
+      "tags": [
+        "new",
+        "practical"
+      ],
+      "isoDate": "2027-01-06",
+      "startHour": 16
+    },
+    {
       "title": "Kids: Upcycled Craft Club",
       "source": "Princeton Public Library",
       "dateLabel": "Jan 06",
@@ -986,20 +959,6 @@
       "tags": [
         "family",
         "culture",
-        "practical"
-      ],
-      "isoDate": "2027-01-06",
-      "startHour": 16
-    },
-    {
-      "title": "Introduction to American Mah Jongg",
-      "source": "Princeton Public Library",
-      "dateLabel": "Jan 06",
-      "timeLabel": "4:00pm - 6:00pm",
-      "location": "Princeton Public Library - Community Room",
-      "url": "https://princetonlibrary.libnet.info/event/18145923",
-      "tags": [
-        "new",
         "practical"
       ],
       "isoDate": "2027-01-06",
@@ -1073,15 +1032,241 @@
       ],
       "isoDate": "2027-01-06",
       "startHour": 19
+    },
+    {
+      "title": "Site: Exhibition by Carlos Agredano",
+      "source": "Princeton University",
+      "dateLabel": "Jan 7",
+      "timeLabel": "8:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano-36",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 8
+    },
+    {
+      "title": "Fall 2026 Painting & Drawing Classes Show",
+      "source": "Princeton University",
+      "dateLabel": "Jan 7",
+      "timeLabel": "9:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fall-2026-painting-drawing-classes-show-15",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 9
+    },
+    {
+      "title": "Fall 2026 Media Arts Classes Show",
+      "source": "Princeton University",
+      "dateLabel": "Jan 7",
+      "timeLabel": "9:00 AM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/fall-2026-media-arts-classes-show-5",
+      "tags": [
+        "new",
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 9
+    },
+    {
+      "title": "English Conversation",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 07",
+      "timeLabel": "10:00am - 11:30am",
+      "location": "Princeton Public Library - Quiet Room",
+      "url": "https://princetonlibrary.libnet.info/event/18012503",
+      "tags": [
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 10
+    },
+    {
+      "title": "Kids: Storytime!",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 07",
+      "timeLabel": "10:30am - 11:00am",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17998796",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 10
+    },
+    {
+      "title": "Kids: Baby Storytime",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 07",
+      "timeLabel": "11:30am - 12:00pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17998945",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 11
+    },
+    {
+      "title": "Kids: Baby Play Group",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 07",
+      "timeLabel": "12:00pm - 1:00pm",
+      "location": "Princeton Public Library - Story Room",
+      "url": "https://princetonlibrary.libnet.info/event/17999126",
+      "tags": [
+        "new",
+        "family",
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 12
+    },
+    {
+      "title": "Friends of PUL Small Talk: Anthony Roth Costanzo in conversation with Professor Stacy Wolf",
+      "source": "Princeton University",
+      "dateLabel": "Jan 7",
+      "timeLabel": "4:00 PM",
+      "location": "Princeton campus",
+      "url": "https://www.princeton.edu/events/2026/friends-pul-small-talk-anthony-roth-costanzo-conversation-professor-stacy-wolf-0",
+      "tags": [
+        "new",
+        "culture",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 16
+    },
+    {
+      "title": "Hobby Swap Donation Drop-Off",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 07",
+      "timeLabel": "4:00pm - 7:00pm",
+      "location": "Princeton Public Library",
+      "url": "https://princetonlibrary.libnet.info/event/18268823",
+      "tags": [
+        "family",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 16
+    },
+    {
+      "title": "Kids: Game On!",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 07",
+      "timeLabel": "4:00pm - 5:00pm",
+      "location": "Princeton Public Library - Myra & Van Williams Spark Lab",
+      "url": "https://princetonlibrary.libnet.info/event/17028607",
+      "tags": [
+        "family",
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 16
+    },
+    {
+      "title": "Fjord",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 7",
+      "timeLabel": "4:00 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=fjord",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 16
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 7",
+      "timeLabel": "4:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 16
+    },
+    {
+      "title": "Annual Reorganization Meeting",
+      "source": "Municipality of Princeton",
+      "dateLabel": "January 7, 2027",
+      "timeLabel": "05:30 PM - 11:59 PM",
+      "location": "Princeton, NJ 08540",
+      "url": "https://www.princetonnj.gov/Calendar.aspx?EID=8166",
+      "tags": [
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 17
+    },
+    {
+      "title": "Panel: \"The American Revolution\" PBS Docuseries",
+      "source": "Princeton Public Library",
+      "dateLabel": "Jan 07",
+      "timeLabel": "6:00pm - 7:15pm",
+      "location": "Off-Site - Princeton High School - Performing Arts Center",
+      "url": "https://princetonlibrary.libnet.info/event/18167602",
+      "tags": [
+        "family",
+        "culture",
+        "rain",
+        "practical"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 18
+    },
+    {
+      "title": "Club Kid",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 7",
+      "timeLabel": "7:10 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=club-kid",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 19
+    },
+    {
+      "title": "The Debut",
+      "source": "Garden Theatre",
+      "dateLabel": "Jan 7",
+      "timeLabel": "7:15 PM",
+      "location": "160 Nassau Street",
+      "url": "https://www.princetongardentheatre.org/film?id=the-debut",
+      "tags": [
+        "culture",
+        "rain"
+      ],
+      "isoDate": "2027-01-07",
+      "startHour": 19
     }
   ],
   "days": [
-    {
-      "iso": "2026-12-31",
-      "label": "Dec 31",
-      "weekday": "Thu",
-      "count": 3
-    },
     {
       "iso": "2027-01-01",
       "label": "Jan 1",
@@ -1117,6 +1302,12 @@
       "label": "Jan 6",
       "weekday": "Wed",
       "count": 18
+    },
+    {
+      "iso": "2027-01-07",
+      "label": "Jan 7",
+      "weekday": "Thu",
+      "count": 16
     }
   ],
   "windowDays": 7,
@@ -1126,7 +1317,7 @@
       "name": "National Weather Service",
       "url": "https://api.weather.gov/",
       "status": "ok",
-      "detail": "Sunny, 45F"
+      "detail": "Clear, 22F"
     },
     {
       "name": "Princeton University Events",
@@ -1138,7 +1329,7 @@
       "name": "Princeton Public Library",
       "url": "https://princetonlibrary.libnet.info/events",
       "status": "ok",
-      "detail": "32 events"
+      "detail": "34 events"
     },
     {
       "name": "Municipality of Princeton",
@@ -1150,7 +1341,7 @@
       "name": "Princeton Garden Theatre",
       "url": "https://www.princetongardentheatre.org/",
       "status": "ok",
-      "detail": "39 showtimes"
+      "detail": "37 showtimes"
     }
   ]
 }
